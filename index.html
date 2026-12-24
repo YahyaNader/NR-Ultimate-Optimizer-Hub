@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NR Ultimate Optimizer Hub — by YahiaNaderMahmoud</title>
+  <meta name="description" content="NR Ultimate Optimizer Hub - All in One Optimization A to Z. Full Max FPS and Clean OS. Very Clean and Very Extreme Plus. Developed by YahiaNaderMahmoud" />
+  <meta name="author" content="YahiaNaderMahmoud" />
+  <meta name="theme-color" content="#00E5FF" />
+  <link rel="icon" type="image/png" href="nr-logo.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="NR Ultimate Optimizer Hub — by YahiaNaderMahmoud" />
+  <meta property="og:description" content="NR Ultimate Optimizer Hub - All in One Optimization A to Z. Full Max FPS and Clean OS. Very Clean and Very Extreme Plus. Developed by YahiaNaderMahmoud" />
+  <meta property="og:image" content="https://yahyanader.github.io/NR-Ultimate-Optimizer-Hub/nr-wallpaper.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&family=Rajdhani:wght@700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #050811;
+      --bg-card: rgba(13, 20, 38, 0.78);
+      --bg-card-solid: #0D1426;
+      --border: rgba(56, 189, 248, 0.16);
+      --border-bright: rgba(0, 229, 255, 0.55);
+      --cyan: #00E5FF;
+      --blue: #3B82F6;
+      --green: #10B981;
+      --amber: #F59E0B;
+      --red: #EF4444;
+      --text: #F8FAFC;
+      --muted: #94A3B8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', 'Cairo', system-ui, sans-serif;
+      overflow-x: hidden;
+      line-height: 1.6;
+    }
+    html[dir="rtl"] body { font-family: 'Cairo', 'Inter', system-ui, sans-serif; }
+
+    /* Scroll Progress */
+    #scrollBar {
+      position: fixed; top: 0; left: 0; height: 3px; width: 0%; z-index: 100;
+      background: linear-gradient(90deg, var(--cyan), var(--blue), var(--green));
+    }
+
+    /* Background Grid & Ambient Glow */
+    .bg-grid {
+      position: fixed; inset: 0; z-index: -2;
+      background-image:
+        linear-gradient(rgba(0, 229, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 229, 255, 0.03) 1px, transparent 1px);
+      background-size: 46px 46px;
+      mask-image: radial-gradient(circle at 50% 20%, black 35%, transparent 88%);
+    }
+    .bg-glow {
+      position: fixed; inset: 0; z-index: -1; pointer-events: none;
+      background:
+        radial-gradient(650px circle at 15% 12%, rgba(0, 229, 255, 0.13), transparent 60%),
+        radial-gradient(700px circle at 85% 22%, rgba(59, 130, 246, 0.12), transparent 65%),
+        radial-gradient(500px circle at 50% 85%, rgba(16, 185, 129, 0.08), transparent 65%);
+    }
+
+    /* Navbar */
+    header {
+      position: sticky; top: 0; z-index: 50;
+      backdrop-filter: blur(18px);
+      background: rgba(5, 8, 17, 0.86);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-wrap {
+      max-width: 1220px; margin: 0 auto; padding: 12px 24px;
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    }
+    .brand { display: flex; align-items: center; gap: 11px; text-decoration: none; color: white; }
+    .brand img {
+      width: 38px; height: 38px; border-radius: 10px;
+      border: 1.5px solid rgba(0, 229, 255, 0.55);
+      box-shadow: 0 0 18px rgba(0, 229, 255, 0.25);
+    }
+    .brand-name { font-family: 'Rajdhani', 'Cairo', sans-serif; font-size: 18px; font-weight: 800; letter-spacing: 0.4px; }
+    .brand-name span { color: var(--cyan); }
+    .nav-links { display: flex; align-items: center; gap: 22px; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-size: 13.5px; font-weight: 600; transition: color 0.2s; }
+    .nav-links a:hover { color: var(--cyan); }
+    .nav-actions { display: flex; align-items: center; gap: 10px; }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 10px 18px; border-radius: 10px; font-weight: 700; font-size: 13.5px;
+      text-decoration: none; cursor: pointer; border: 1px solid transparent; transition: all 0.22s ease;
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, #00E5FF, #0091EA);
+      color: #04101D; box-shadow: 0 8px 26px rgba(0, 229, 255, 0.3);
+    }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 12px 34px rgba(0, 229, 255, 0.48); }
+    .btn-secondary {
+      background: rgba(30, 41, 59, 0.72); border-color: rgba(148, 163, 184, 0.22); color: var(--text);
+    }
+    .btn-secondary:hover { border-color: var(--cyan); color: var(--cyan); }
+    .btn-youtube { background: linear-gradient(135deg, #EF4444, #B91C1C); color: white; }
+    .btn-youtube:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(239, 68, 68, 0.38); }
+    .btn-discord { background: linear-gradient(135deg, #5865F2, #4752C4); color: white; }
+    .btn-discord:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(88, 101, 242, 0.42); }
+    .btn-lg { padding: 14px 26px; font-size: 15px; border-radius: 12px; }
+
+    .container { max-width: 1220px; margin: 0 auto; padding: 0 24px; }
+
+    /* HERO (2-Column Executive Layout) */
+    .hero {
+      padding: 68px 0 46px;
+      display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 38px; align-items: center;
+    }
+    .status-pill {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(0, 229, 255, 0.08); border: 1px solid rgba(0, 229, 255, 0.34);
+      color: var(--cyan); font-size: 12px; font-weight: 700; margin-bottom: 18px;
+    }
+    .pulse-dot {
+      width: 8px; height: 8px; border-radius: 50%; background: var(--green);
+      box-shadow: 0 0 10px var(--green); animation: pulse 1.8s infinite;
+    }
+    @keyframes pulse { 0%,100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.45; transform: scale(1.3); } }
+
+    .hero h1 {
+      font-family: 'Rajdhani', 'Cairo', sans-serif;
+      font-size: clamp(36px, 4.8vw, 58px); font-weight: 900; line-height: 1.05;
+      margin-bottom: 16px;
+    }
+    .grad-text {
+      background: linear-gradient(135deg, #00E5FF 10%, #3B82F6 60%, #34D399 100%);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .hero p.lead { color: #CBD5E1; font-size: 15.5px; margin-bottom: 20px; }
+    .pills-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
+    .mini-pill {
+      font-size: 12px; font-weight: 700; padding: 5px 12px; border-radius: 8px;
+      background: rgba(15, 23, 42, 0.85); border: 1px solid var(--border); color: #E2E8F0;
+    }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 18px; }
+    .trust-row { display: flex; flex-wrap: wrap; gap: 16px; font-size: 12.5px; color: var(--muted); }
+    .trust-row span strong { color: var(--cyan); }
+
+    /* Hero App Window Visual */
+    .app-frame {
+      background: #080E1B; border: 1.5px solid rgba(0, 229, 255, 0.32);
+      border-radius: 16px; overflow: hidden;
+      box-shadow: 0 24px 70px rgba(0, 0, 0, 0.65), 0 0 40px rgba(0, 229, 255, 0.12);
+    }
+    .app-titlebar {
+      background: #050912; padding: 10px 14px; border-bottom: 1px solid #1E293B;
+      display: flex; align-items: center; justify-content: space-between; font-size: 11.5px;
+    }
+    .dots { display: flex; gap: 6px; }
+    .dots span { width: 10px; height: 10px; border-radius: 50%; }
+    .app-body { display: grid; grid-template-columns: 148px 1fr; min-height: 315px; }
+    .app-side {
+      background: #0A101F; border-inline-end: 1px solid #1B253A; padding: 12px 10px;
+      display: flex; flex-direction: column; gap: 5px; font-size: 11px; color: #94A3B8;
+    }
+    .side-item { padding: 6px 8px; border-radius: 7px; font-weight: 600; }
+    .side-item.active { background: rgba(0, 229, 255, 0.14); color: var(--cyan); border: 1px solid rgba(0, 229, 255, 0.25); }
+    .app-main { padding: 14px; display: flex; flex-direction: column; gap: 10px; }
+    .mock-cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+    .mock-card {
+      background: #10182B; border: 1px solid #1E2D4A; border-radius: 9px; padding: 10px;
+    }
+    .mock-card small { font-size: 9.5px; color: var(--cyan); font-weight: 800; display: block; }
+    .mock-card strong { font-size: 14px; color: white; }
+    .mock-score {
+      background: #0E172A; border: 1px solid rgba(16, 185, 129, 0.35); border-radius: 9px; padding: 10px;
+    }
+    .mock-bar { height: 7px; background: #1E293B; border-radius: 99px; margin-top: 6px; overflow: hidden; }
+    .mock-bar div { height: 100%; width: 96%; background: linear-gradient(90deg, #10B981, #00E5FF); }
+    .mock-console {
+      background: #04070E; border: 1px solid #1B253A; border-radius: 8px; padding: 8px 10px;
+      font-family: 'JetBrains Mono', monospace; font-size: 10px; color: #34D399; line-height: 1.5;
+    }
+
+    /* Proof Strip */
+    .proof-strip {
+      display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; margin: 28px 0 60px;
+    }
+    .proof-box {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: 14px; padding: 18px 12px; text-align: center;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+    .proof-box:hover { transform: translateY(-4px); border-color: var(--border-bright); }
+    .proof-num { font-family: 'Rajdhani', sans-serif; font-size: 30px; font-weight: 800; color: var(--cyan); line-height: 1.1; }
+    .proof-lbl { font-size: 11.5px; color: var(--muted); font-weight: 600; margin-top: 4px; }
+
+    /* Sections */
+    .sec { padding: 52px 0; }
+    .sec-head { text-align: center; max-width: 720px; margin: 0 auto 38px; }
+    .sec-tag { color: var(--cyan); font-size: 12px; font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; margin-bottom: 6px; }
+    .sec-head h2 { font-family: 'Rajdhani', 'Cairo', sans-serif; font-size: clamp(28px, 4vw, 40px); font-weight: 900; margin-bottom: 10px; }
+    .sec-head p { color: var(--muted); font-size: 15px; }
+
+    /* Bento Features */
+    .bento { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .card {
+      background: var(--bg-card); border: 1px solid var(--border); border-radius: 16px; padding: 24px;
+      transition: all 0.24s ease;
+    }
+    .card:hover { transform: translateY(-5px); border-color: var(--border-bright); box-shadow: 0 18px 40px rgba(0,0,0,0.45); }
+    .card-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
+    .card-icon {
+      width: 44px; height: 44px; border-radius: 11px; background: rgba(0, 229, 255, 0.1);
+      border: 1px solid rgba(0, 229, 255, 0.26); display: grid; place-items: center; font-size: 21px;
+    }
+    .badge {
+      font-size: 10.5px; font-weight: 800; padding: 4px 10px; border-radius: 999px;
+      background: rgba(16, 185, 129, 0.14); color: #34D399; border: 1px solid rgba(16, 185, 129, 0.3);
+    }
+    .card h3 { font-size: 17px; font-weight: 800; margin-bottom: 8px; }
+    .card p { font-size: 13.5px; color: var(--muted); }
+
+    /* Interactive App Preview Gallery */
+    .tabs-bar { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-bottom: 22px; }
+    .tab-btn {
+      padding: 9px 16px; border-radius: 999px; font-weight: 700; font-size: 13px;
+      background: rgba(15, 23, 42, 0.8); color: var(--muted); border: 1px solid var(--border);
+      cursor: pointer; transition: all 0.2s;
+    }
+    .tab-btn.active, .tab-btn:hover { background: rgba(0, 229, 255, 0.15); color: var(--cyan); border-color: var(--cyan); }
+    .preview-stage {
+      background: #080E1B; border: 1.5px solid var(--border); border-radius: 18px; padding: 24px;
+      display: grid; grid-template-columns: 1fr 1.15fr; gap: 24px; align-items: center;
+    }
+    .preview-text h3 { font-size: 22px; font-weight: 800; margin-bottom: 10px; color: white; }
+    .preview-text p { color: #CBD5E1; font-size: 14.5px; margin-bottom: 16px; }
+    .preview-list { list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 13.5px; color: #94A3B8; }
+    .preview-list li::before { content: "✓ "; color: var(--green); font-weight: 900; }
+    .preview-visual {
+      background: #050912; border: 1px solid #1E293B; border-radius: 12px; overflow: hidden;
+      min-height: 250px; display: flex; flex-direction: column; justify-content: center;
+    }
+    .preview-visual img { width: 100%; height: 260px; object-fit: cover; display: block; }
+
+    /* Security & SHA-256 Card */
+    .sec-card {
+      background: linear-gradient(135deg, rgba(13, 20, 38, 0.92), rgba(6, 28, 36, 0.72));
+      border: 1px solid rgba(16, 185, 129, 0.35); border-radius: 18px; padding: 28px;
+      display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 28px; align-items: center;
+    }
+    .hash-box {
+      background: #050912; border: 1px solid #1E293B; border-radius: 10px; padding: 12px 14px;
+      margin: 14px 0; display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    }
+    .hash-code {
+      font-family: 'JetBrains Mono', monospace; font-size: 11.5px; color: var(--cyan);
+      word-break: break-all;
+    }
+    .sec-points { display: flex; flex-direction: column; gap: 14px; }
+    .sec-pt { display: flex; gap: 12px; align-items: flex-start; }
+    .sec-pt-ico {
+      width: 38px; height: 38px; flex-shrink: 0; border-radius: 10px;
+      background: rgba(16, 185, 129, 0.14); border: 1px solid rgba(16, 185, 129, 0.3);
+      display: grid; place-items: center; font-size: 17px;
+    }
+    .sec-pt h4 { font-size: 14.5px; font-weight: 800; }
+    .sec-pt p { font-size: 12.8px; color: var(--muted); }
+
+    /* ARCHITECT / DEVELOPER SPOTLIGHT (YAHIA NADER MAHMOUD) */
+    .dev-card {
+      background: linear-gradient(135deg, rgba(13, 20, 38, 0.95), rgba(0, 46, 68, 0.55));
+      border: 1.5px solid rgba(0, 229, 255, 0.38); border-radius: 22px; padding: 36px;
+      display: grid; grid-template-columns: 270px 1fr; gap: 34px; align-items: center;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+    }
+    .dev-photo-wrap { position: relative; text-align: center; }
+    .dev-photo {
+      width: 245px; height: 245px; object-fit: cover; border-radius: 22px;
+      border: 2.5px solid var(--cyan);
+      box-shadow: 0 0 36px rgba(0, 229, 255, 0.3);
+    }
+    .dev-badge {
+      display: inline-flex; align-items: center; gap: 6px; margin-top: 12px;
+      padding: 5px 14px; border-radius: 999px; font-size: 11px; font-weight: 800;
+      background: rgba(16, 185, 129, 0.15); border: 1px solid rgba(16, 185, 129, 0.45); color: #34D399;
+    }
+    .dev-role { color: var(--cyan); font-size: 12px; font-weight: 800; letter-spacing: 1.4px; text-transform: uppercase; }
+    .dev-name { font-family: 'Rajdhani', 'Cairo', sans-serif; font-size: 34px; font-weight: 900; margin: 4px 0 6px; }
+    .dev-sub { color: #38BDF8; font-weight: 700; font-size: 14.5px; margin-bottom: 14px; }
+    .dev-quote {
+      border-inline-start: 3px solid var(--cyan); padding-inline-start: 16px;
+      color: #CBD5E1; font-size: 14.5px; margin-bottom: 18px;
+    }
+    .dev-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+    .dev-chip {
+      padding: 5px 12px; border-radius: 8px; font-size: 12px; font-weight: 700;
+      background: rgba(15, 23, 42, 0.85); border: 1px solid var(--border); color: #E2E8F0;
+    }
+    .dev-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+
+    /* FAQ */
+    .faq-list { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 12px; }
+    details.faq-item {
+      background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px; padding: 18px 22px;
+    }
+    details.faq-item[open] { border-color: var(--border-bright); }
+    details.faq-item summary {
+      font-weight: 700; font-size: 15px; cursor: pointer; list-style: none;
+      display: flex; justify-content: space-between; align-items: center;
+    }
+    details.faq-item summary::after { content: '+'; color: var(--cyan); font-size: 20px; font-weight: 800; }
+    details.faq-item[open] summary::after { content: '−'; }
+    details.faq-item p { margin-top: 12px; color: var(--muted); font-size: 13.8px; }
+
+    footer {
+      margin-top: 64px; border-top: 1px solid var(--border);
+      background: rgba(4, 7, 15, 0.94); padding: 32px 0; text-align: center;
+      color: var(--muted); font-size: 13px;
+    }
+    footer a { color: var(--cyan); text-decoration: none; font-weight: 600; }
+
+    @media (max-width: 980px) {
+      .hero, .preview-stage, .sec-card, .dev-card { grid-template-columns: 1fr; }
+      .proof-strip { grid-template-columns: repeat(3, 1fr); }
+      .bento { grid-template-columns: repeat(2, 1fr); }
+      .nav-links { display: none; }
+    }
+    @media (max-width: 620px) {
+      .proof-strip { grid-template-columns: repeat(2, 1fr); }
+      .bento { grid-template-columns: 1fr; }
+      .app-body { grid-template-columns: 1fr; }
+      .app-side { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div id="scrollBar"></div>
+  <div class="bg-grid"></div>
+  <div class="bg-glow"></div>
+
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="#">
+        <img src="nr-logo.png" alt="NR Ultimate Optimizer Hub Logo" />
+        <span class="brand-name">NR ULTIMATE <span>OPTIMIZER HUB</span></span>
+      </a>
+      <nav class="nav-links">
+        <a href="#features" data-en="Features" data-ar="المميزات">Features</a>
+        <a href="#preview" data-en="Interface" data-ar="واجهة الأداة">Interface</a>
+        <a href="#security" data-en="Security" data-ar="الأمان">Security</a>
+        <a href="#developer" data-en="Developer" data-ar="المطور">Developer</a>
+        <a href="#faq" data-en="FAQ" data-ar="الأسئلة">FAQ</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="langBtn" class="btn btn-secondary" type="button">العربية</button>
+        <a id="navDl" class="btn btn-primary" href="https://github.com/YahyaNader/NR-Ultimate-Optimizer-Hub/releases/latest">
+          ⬇ <span data-en="Download Setup" data-ar="تحميل الأداة">Download Setup</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- HERO -->
+    <section class="hero">
+      <div>
+        <div class="status-pill">
+          <span class="pulse-dot"></span>
+          <span data-en="WINDOWS 10 & 11 (64-BIT) • 100% FREE • AUTO-UPDATING" data-ar="ويندوز 10 و 11 (64-bit) • مجاني بالكامل • تحديث تلقائي">
+            WINDOWS 10 & 11 (64-BIT) • 100% FREE • AUTO-UPDATING
+          </span>
+        </div>
+
+        <h1>
+          <span data-en="MAX FPS." data-ar="أقصى فريمات.">MAX FPS.</span><br />
+          <span class="grad-text" data-en="ZERO LATENCY. CLEAN OS." data-ar="أقل تأخير. ويندوز صاروخي.">ZERO LATENCY. CLEAN OS.</span>
+        </h1>
+
+        <p class="lead"
+           data-en="NR Ultimate Optimizer Hub - All in One Optimization A to Z. Full Max FPS and Clean OS. Very Clean and Very Extreme Plus. Developed by YahiaNaderMahmoud"
+           data-ar="NR Ultimate Optimizer Hub — الأداة الشاملة من الألف للياء لتحسين ويندوز، رفع الفريمات لأقصى حد، تقليل الـ Input Lag، وتنظيف النظام بالكامل. تطوير يحيى نادر محمود.">
+          NR Ultimate Optimizer Hub - All in One Optimization A to Z. Full Max FPS and Clean OS. Very Clean and Very Extreme Plus. Developed by YahiaNaderMahmoud
+        </p>
+
+        <div class="pills-row">
+          <span class="mini-pill">⚡ 0.50ms Kernel Timer</span>
+          <span class="mini-pill">🛡️ Anti-Cheat Safe</span>
+          <span class="mini-pill">🎮 GameLoop &amp; FPS Boost</span>
+          <span class="mini-pill">↩️ 1-Click Full Revert</span>
+        </div>
+
+        <div class="cta-row">
+          <a id="heroDl" class="btn btn-primary btn-lg" href="https://github.com/YahyaNader/NR-Ultimate-Optimizer-Hub/releases/latest">
+            ⬇ <span data-en="Download Official Setup" data-ar="تحميل برنامج التثبيت الرسمي (Setup)">Download Official Setup</span>
+          </a>
+          <a class="btn btn-youtube btn-lg" href="https://youtube.com/@yahianadermahmoudtech" target="_blank" rel="noopener">
+            ▶ <span data-en="YouTube" data-ar="يوتيوب">YouTube</span>
+          </a>
+          <a class="btn btn-discord btn-lg" href="https://discord.gg/N3UdcMkabB" target="_blank" rel="noopener">
+            💬 <span data-en="Discord" data-ar="ديسكورد">Discord</span>
+          </a>
+        </div>
+
+        <div class="trust-row">
+          <span>📦 <strong id="metaFile">NR-Ultimate-Optimizer-Hub-Setup.exe</strong></span>
+          <span>💾 <strong id="metaSize">4.68 MB</strong></span>
+          <span>🔥 <span data-en="Downloads:" data-ar="التحميلات:">Downloads:</span> <strong id="metaDl">Live</strong></span>
+        </div>
+      </div>
+
+      <!-- Upright Interactive App Preview Frame -->
+      <div class="app-frame">
+        <div class="app-titlebar">
+          <div class="dots">
+            <span style="background:#EF4444"></span>
+            <span style="background:#F59E0B"></span>
+            <span style="background:#10B981"></span>
+          </div>
+          <div style="color:#CBD5E1;font-weight:700;">NR Ultimate Optimizer Hub — by YahiaNaderMahmoud</div>
+          <div style="color:#10B981;font-weight:800;font-size:10px;">ADMIN</div>
+        </div>
+        <div class="app-body">
+          <div class="app-side">
+            <div class="side-item active">📊 Dashboard</div>
+            <div class="side-item">📦 App Installer (145)</div>
+            <div class="side-item">🗑️ Uninstaller</div>
+            <div class="side-item">⚡ Kernel &amp; Tweaks (103)</div>
+            <div class="side-item">🎮 Game Booster</div>
+            <div class="side-item">⚙️ Services (44)</div>
+            <div class="side-item">🎯 Latency &amp; MSI</div>
+            <div class="side-item">🔐 CyberSec &amp; DNS</div>
+            <div class="side-item">🖼️ 4K Wallpapers</div>
+          </div>
+          <div class="app-main">
+            <div class="mock-cards">
+              <div class="mock-card"><small>PROCESSOR LIVE</small><strong>12% CPU • Unparked</strong></div>
+              <div class="mock-card"><small>GPU &amp; MSI MODE</small><strong>46°C • MSI High</strong></div>
+              <div class="mock-card"><small>KERNEL TIMER</small><strong>0.50 ms Ultra-Low</strong></div>
+              <div class="mock-card"><small>STANDBY RAM</small><strong>Auto-Guard Active</strong></div>
+            </div>
+            <div class="mock-score">
+              <div style="display:flex;justify-content:space-between;font-size:11px;font-weight:800;">
+                <span style="color:#00E5FF;">NR OPTIMIZATION SCORE</span>
+                <span style="color:#34D399;">96% MAXED</span>
+              </div>
+              <div class="mock-bar"><div></div></div>
+            </div>
+            <div class="mock-console">
+              [OK] Applied NR Extreme Plus + Low-Latency Kernel Pack<br/>
+              [MSI] GPU &amp; Network PCIe Controllers -&gt; MSI High Priority<br/>
+              [RAM] Purged Standby List (+2,140 MB Reclaimed)<br/>
+              [READY] NR Ultimate Optimizer Hub — Live Protection ON
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROOF STRIP -->
+    <div class="proof-strip">
+      <div class="proof-box"><div class="proof-num">145</div><div class="proof-lbl" data-en="Official Apps" data-ar="برنامج رسمي">Official Apps</div></div>
+      <div class="proof-box"><div class="proof-num">103</div><div class="proof-lbl" data-en="Kernel & FPS Tweaks" data-ar="تعديل للنواة والـ FPS">Kernel &amp; FPS Tweaks</div></div>
+      <div class="proof-box"><div class="proof-num">44</div><div class="proof-lbl" data-en="Audited Services" data-ar="خدمة مفحوصة">Audited Services</div></div>
+      <div class="proof-box"><div class="proof-num">50</div><div class="proof-lbl" data-en="AppX Debloater" data-ar="حزمة AppX">AppX Debloater</div></div>
+      <div class="proof-box"><div class="proof-num">22</div><div class="proof-lbl" data-en="WIN_FIX Tools" data-ar="أداة إصلاح">WIN_FIX Tools</div></div>
+      <div class="proof-box"><div class="proof-num">0%</div><div class="proof-lbl" data-en="Ban Risk" data-ar="خطر بان">Ban Risk</div></div>
+    </div>
+
+    <!-- FEATURES BENTO -->
+    <section id="features" class="sec">
+      <div class="sec-head">
+        <div class="sec-tag" data-en="ENGINEERED FROM A TO Z" data-ar="هندسة احترافية من الألف للياء">ENGINEERED FROM A TO Z</div>
+        <h2 data-en="Everything You Need in One Powerful Hub" data-ar="كل أدوات التحسين والحماية في برنامج واحد">Everything You Need in One Powerful Hub</h2>
+        <p data-en="Every registry tweak and service change is backed up automatically before applying, with 1-click full rollback."
+           data-ar="كل تعديل في الريجستري أو الخدمات بيتعمله Backup تلقائي قبل التطبيق، وتقدر ترجّع كل حاجة بضغطة زر.">
+          Every registry tweak and service change is backed up automatically before applying, with 1-click full rollback.
+        </p>
+      </div>
+
+      <div class="bento">
+        <div class="card">
+          <div class="card-top"><div class="card-icon">⚡</div><span class="badge">103 TWEAKS</span></div>
+          <h3 data-en="Kernel, CPU, GPU & FPS Maxxing" data-ar="تعديلات النواة والمعالج والكارت">Kernel, CPU, GPU &amp; FPS Maxxing</h3>
+          <p data-en="MMCSS Gaming, Win32PrioritySeparation, BCD Dynamic Tick Off, Per-Core NVIDIA DPC, DXGKrnl zero latency, USB 3.0 link power off, NDIS RSS & SpeedUp pack."
+             data-ar="ضبط MMCSS وأولويات المعالج وكارت الشاشة، توجيه مقاطعات NVIDIA، تعطيل توفير طاقة USB 3.0، وتسريع الشبكة والـ NVMe.">
+            MMCSS Gaming, Win32PrioritySeparation, BCD Dynamic Tick Off, Per-Core NVIDIA DPC, DXGKrnl zero latency, USB 3.0 link power off, NDIS RSS &amp; SpeedUp pack.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="card-top"><div class="card-icon">🎮</div><span class="badge">SYSTEM TRAY</span></div>
+          <h3 data-en="Auto Game Booster & Startup Manager" data-ar="معزز الألعاب التلقائي وبدء التشغيل">Auto Game Booster &amp; Startup Manager</h3>
+          <p data-en="Runs silently in System Tray, auto-detects GameLoop, Valorant, CS2 & Fortnite to boost RAM/Power/CPU automatically, plus Steam, Discord & Startup Manager."
+             data-ar="يعمل بصمت في الـ System Tray ويلقط تشغيل GameLoop وValorant وCS2 تلقائياً لتفعيل وضع الأداء الأقصى مع مدير برامج بدء التشغيل.">
+            Runs silently in System Tray, auto-detects GameLoop, Valorant, CS2 &amp; Fortnite to boost RAM/Power/CPU automatically, plus Steam, Discord &amp; Startup Manager.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="card-top"><div class="card-icon">📦</div><span class="badge">145 APPS</span></div>
+          <h3 data-en="Official All-in-One App Installer" data-ar="مثبت البرامج الرسمي (145 برنامج)">Official All-in-One App Installer</h3>
+          <p data-en="Silent WinGet installation across 9 categories (Browsers, Gaming, Runtimes, Utilities, Audio, Media, Dev, CyberSec, Office) with 1-click presets & bulk updates."
+             data-ar="تثبيت صامت وآمن لـ 145 برنامج في 9 أقسام مع باقات جاهزة (Gamer / Creator / Dev / CyberSec) وتحديث كل برامج الجهاز بضغطة واحدة.">
+            Silent WinGet installation across 9 categories (Browsers, Gaming, Runtimes, Utilities, Audio, Media, Dev, CyberSec, Office) with 1-click presets &amp; bulk updates.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="card-top"><div class="card-icon">🗑️</div><span class="badge">ROOT CLEAN</span></div>
+          <h3 data-en="Revo-Style Deep Root Uninstaller" data-ar="حذف البرامج من الجذور بالكامل">Revo-Style Deep Root Uninstaller</h3>
+          <p data-en="Lists every Win32 & Microsoft Store AppX app, kills locked processes, deprovisions bloat, and wipes leftover folders, AppData, shortcuts & orphan registry keys."
+             data-ar="يعرض كل برامج الويندوز وتطبيقات مايكروسوفت ويزيلها من جذورها مع مسح بقايا AppData والاختصارات والريجستري.">
+            Lists every Win32 &amp; Microsoft Store AppX app, kills locked processes, deprovisions bloat, and wipes leftover folders, AppData, shortcuts &amp; orphan registry keys.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="card-top"><div class="card-icon">🎯</div><span class="badge">MSI + BENCH</span></div>
+          <h3 data-en="Latency Lab, PCIe MSI & BIOS Guide" data-ar="مختبر التأخير وMSI ودليل الـ BIOS">Latency Lab, PCIe MSI &amp; BIOS Guide</h3>
+          <p data-en="Real-time Kernel Timer & Jitter benchmark, Before vs After Discord comparison card, visual per-device PCIe MSI table, and Intel/AMD BIOS optimization guide."
+             data-ar="اختبار حقيقي لتايمر النواة والـ Jitter، كارت مقارنة Before/After، تحكم فردي في MSI لكارت الشاشة والشبكة، ودليل BIOS.">
+            Real-time Kernel Timer &amp; Jitter benchmark, Before vs After Discord comparison card, visual per-device PCIe MSI table, and Intel/AMD BIOS optimization guide.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="card-top"><div class="card-icon">🔐</div><span class="badge">CYBER + DNS</span></div>
+          <h3 data-en="CyberSec Inspector & Fastest DNS" data-ar="الأمن السيبراني وأسرع DNS">CyberSec Inspector &amp; Fastest DNS</h3>
+          <p data-en="Benchmarks 6 global gaming/security DNS providers with 1-click Apply, monitors active TCP ports & PIDs live, inspects Hosts file & scores Windows security."
+             data-ar="يقيس أسرع سيرفر DNS على خطك ويطبّقه فوراً، ويعرض الاتصالات والبورتات المفتوحة لايف مع تقييم أمان شامل وفحص Hosts.">
+            Benchmarks 6 global gaming/security DNS providers with 1-click Apply, monitors active TCP ports &amp; PIDs live, inspects Hosts file &amp; scores Windows security.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="card-top"><div class="card-icon">⚙️</div><span class="badge">44 SERVICES</span></div>
+          <h3 data-en="Audited Services & AppX Debloater" data-ar="مدير الخدمات والـ Debloater">Audited Services &amp; AppX Debloater</h3>
+          <p data-en="Individual checkboxes + Disable All Safe + Xbox Only with exact startup backup, 50-package anti-reinstall AppX Debloater, plus Defender & Windows Update controls."
+             data-ar="تحكم كامل في 44 خدمة مفحوصة و50 حزمة AppX مع منع عودتها تاني، بالإضافة لتحكم كامل في Windows Defender وWindows Update.">
+            Individual checkboxes + Disable All Safe + Xbox Only with exact startup backup, 50-package anti-reinstall AppX Debloater, plus Defender &amp; Windows Update controls.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="card-top"><div class="card-icon">🧹</div><span class="badge">AUTO-GUARD</span></div>
+          <h3 data-en="Native Standby RAM & Right-Click Pack" data-ar="تنظيف الرام الذكي وقائمة كليك يمين">Native Standby RAM &amp; Right-Click Pack</h3>
+          <p data-en="Real WinAPI Standby RAM purge, automatic >75% Smart RAM Guard, GPU shader/temp cleaner, and a 6-tool NR Desktop Right-Click Menu (with 1-click remove)."
+             data-ar="تفريغ حقيقي للـ Standby RAM تلقائياً لما يتجاوز 75%، تنظيف كاش الكارت والتمب، وقائمة كليك يمين احترافية من 6 أدوات.">
+            Real WinAPI Standby RAM purge, automatic &gt;75% Smart RAM Guard, GPU shader/temp cleaner, and a 6-tool NR Desktop Right-Click Menu (with 1-click remove).
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="card-top"><div class="card-icon">🖼️</div><span class="badge">LIVE 4K HUB</span></div>
+          <h3 data-en="4K Wallpapers Hub & WIN_FIX (22 Tools)" data-ar="خلفيات 4K لايف ومركز إصلاح WIN_FIX">4K Wallpapers Hub &amp; WIN_FIX (22 Tools)</h3>
+          <p data-en="Auto-updating 4K Fresh Drops, embedded 4kwallpapers.com browser, local downloads gallery, System-Wide 4K Wallpaper enforcement, and 22 WIN_FIX system repairs."
+             data-ar="آلاف خلفيات 4K المتجددة تلقائياً مع تطبيق إجباري على الديسكتوب والـ Lock Screen وشاشة الباسورد، بالإضافة لـ 22 أداة إصلاح WIN_FIX.">
+            Auto-updating 4K Fresh Drops, embedded 4kwallpapers.com browser, local downloads gallery, System-Wide 4K Wallpaper enforcement, and 22 WIN_FIX system repairs.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE APP INTERFACE PREVIEW -->
+    <section id="preview" class="sec">
+      <div class="sec-head">
+        <div class="sec-tag" data-en="INSIDE THE SUITE" data-ar="جولة داخل الأداة">INSIDE THE SUITE</div>
+        <h2 data-en="Explore Every Module" data-ar="استكشف أقسام الأداة التفاعلية">Explore Every Module</h2>
+      </div>
+
+      <div class="tabs-bar">
+        <button class="tab-btn active" data-tab="wallpapers">🖼️ 4K Wallpapers &amp; NR 4K</button>
+        <button class="tab-btn" data-tab="tweaks">⚡ Kernel &amp; Tweaks (103)</button>
+        <button class="tab-btn" data-tab="booster">🎮 Game Booster &amp; Tray</button>
+        <button class="tab-btn" data-tab="latency">🎯 Latency, MSI &amp; Before/After</button>
+        <button class="tab-btn" data-tab="cyber">🔐 CyberSec &amp; Fastest DNS</button>
+      </div>
+
+      <div class="preview-stage">
+        <div class="preview-text">
+          <h3 id="pvTitle">Live 4K Wallpapers Hub + System-Wide NR 4K Enforcement</h3>
+          <p id="pvDesc">Browse thousands of auto-updating 4K wallpapers, switch to embedded 4kwallpapers.com right inside the app, view your downloaded local gallery, or enforce the built-in NR Ultimate 4K wallpaper across Desktop, Lock Screen, Sign-In screen &amp; all Windows accounts.</p>
+          <ul id="pvList" class="preview-list">
+            <li>Fresh Drops &amp; Random 4K live feeds updated automatically</li>
+            <li>Embedded 4kwallpapers.com with Auto-Apply on Download</li>
+            <li>My Downloaded local gallery + 1-click Open Folder</li>
+            <li>System-Wide enforcement on Desktop, Lock Screen &amp; Sign-In</li>
+          </ul>
+        </div>
+        <div class="preview-visual" id="pvVisual">
+          <img src="nr-wallpaper.jpg" alt="NR Ultimate 4K Official Wallpaper" />
+        </div>
+      </div>
+    </section>
+
+    <!-- SECURITY & SHA-256 VERIFICATION -->
+    <section id="security" class="sec">
+      <div class="sec-head">
+        <div class="sec-tag" data-en="VERIFIED & PROTECTED" data-ar="أمان وشفافية 100%">VERIFIED &amp; PROTECTED</div>
+        <h2 data-en="Clean, Anti-Cheat Safe & Reversible" data-ar="آمن تماماً على الألعاب والـ Anti-Cheat">Clean, Anti-Cheat Safe &amp; Reversible</h2>
+      </div>
+
+      <div class="sec-card">
+        <div>
+          <span class="badge" style="display:inline-block;margin-bottom:10px;">🛡️ VERIFIED OFFICIAL SETUP</span>
+          <h3 style="font-size:21px;font-weight:800;">NR-Ultimate-Optimizer-Hub-Setup.exe</h3>
+          <p style="color:var(--muted);font-size:13.5px;margin-top:6px;"
+             data-en="Every registry tweak and service change is backed up automatically before applying. Operates strictly on official Windows settings — never touches or injects into game files."
+             data-ar="كل تعديل بيتحفظ في نسخة احتياطية قبل التنفيذ، والأداة تشتغل على إعدادات ويندوز الرسمية فقط ولا تلمس ملفات الألعاب نهائياً.">
+            Every registry tweak and service change is backed up automatically before applying. Operates strictly on official Windows settings — never touches or injects into game files.
+          </p>
+          <div class="hash-box">
+            <div>
+              <small style="color:var(--muted);font-size:10.5px;font-weight:700;display:block;">OFFICIAL SHA-256 CHECKSUM:</small>
+              <div class="hash-code" id="shaVal">cbfdb960de8490970502ee05a5139f4576d983696ca78aebaeed2004963685aa</div>
+            </div>
+            <button id="copySha" class="btn btn-secondary" type="button" style="padding:8px 12px;font-size:12px;">📋 Copy</button>
+          </div>
+        </div>
+
+        <div class="sec-points">
+          <div class="sec-pt">
+            <div class="sec-pt-ico">🎮</div>
+            <div>
+              <h4 data-en="100% Anti-Cheat Compliant" data-ar="متوافق 100% مع كل أنظمة الـ Anti-Cheat">100% Anti-Cheat Compliant</h4>
+              <p data-en="Safe with Riot Vanguard, Easy Anti-Cheat (EAC), BattlEye, RICOCHET, GameLoop & VAC." data-ar="آمن تماماً مع Vanguard وEAC وBattlEye وRICOCHET وGameLoop وVAC.">Safe with Riot Vanguard, Easy Anti-Cheat (EAC), BattlEye, RICOCHET, GameLoop &amp; VAC.</p>
+            </div>
+          </div>
+          <div class="sec-pt">
+            <div class="sec-pt-ico">↩️</div>
+            <div>
+              <h4 data-en="Automatic Pre-Tweak Backup & Restore Point" data-ar="نسخة احتياطية تلقائية + نقطة استعادة">Automatic Pre-Tweak Backup &amp; Restore Point</h4>
+              <p data-en="Saves original Registry & Services values before any change so you can Revert All in 1 click." data-ar="بيحفظ قيم الريجستري والخدمات الأصلية قبل أي تغيير عشان ترجع كل حاجة بضغطة زر.">Saves original Registry &amp; Services values before any change so you can Revert All in 1 click.</p>
+            </div>
+          </div>
+          <div class="sec-pt">
+            <div class="sec-pt-ico">🔄</div>
+            <div>
+              <h4 data-en="Automatic Official Updates" data-ar="تحديثات رسمية تلقائية">Automatic Official Updates</h4>
+              <p data-en="Connected directly to official GitHub Releases so every user always gets the latest optimizations." data-ar="مربوط مباشرة بـ GitHub Releases عشان يوصلك كل تحديث جديد تلقائياً.">Connected directly to official GitHub Releases so every user always gets the latest optimizations.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- THE ARCHITECT — YAHIA NADER MAHMOUD -->
+    <section id="developer" class="sec">
+      <div class="sec-head">
+        <div class="sec-tag" data-en="THE ARCHITECT & DEVELOPER" data-ar="المطور والمؤسس">THE ARCHITECT &amp; DEVELOPER</div>
+        <h2 data-en="ENGINEERED BY YAHIA NADER MAHMOUD" data-ar="من تصميم وتطوير يحيى نادر محمود">ENGINEERED BY <span class="grad-text">YAHIA NADER MAHMOUD</span></h2>
+      </div>
+
+      <div class="dev-card">
+        <div class="dev-photo-wrap">
+          <img src="developer.webp" alt="Yahia Nader Mahmoud — Developer of NR Ultimate Optimizer Hub" class="dev-photo" />
+          <div class="dev-badge">✔ VERIFIED DEVELOPER</div>
+        </div>
+
+        <div>
+          <div class="dev-role" data-en="FOUNDER & LEAD DEVELOPER" data-ar="المؤسس والمطور الرئيسي">FOUNDER &amp; LEAD DEVELOPER</div>
+          <h3 class="dev-name">Yahia Nader Mahmoud</h3>
+          <div class="dev-sub" data-en="Windows Optimization Specialist • Tech YouTuber • Cybersecurity Enthusiast" data-ar="متخصص تحسين وتعديل أنظمة ويندوز • صانع محتوى تقني • مهتم بالأمن السيبراني">
+            Windows Optimization Specialist • Tech YouTuber • Cybersecurity Enthusiast
+          </div>
+          <blockquote class="dev-quote"
+                      data-en="&quot;I built NR Ultimate Optimizer Hub from A to Z to give every gamer and PC user maximum FPS, lowest possible input latency, a crystal-clean Windows experience, and full rollback safety — 100% free forever.&quot;"
+                      data-ar="&quot;صممت NR Ultimate Optimizer Hub من الألف للياء عشان أدي كل جيمر ومستخدم كمبيوتر أعلى فريمات، أقل تأخير ممكن، وويندوز خفيف ونظيف بأمان كامل واسترجاع بضغطة زر — مجاناً بالكامل للأبد.&quot;">
+            "I built NR Ultimate Optimizer Hub from A to Z to give every gamer and PC user maximum FPS, lowest possible input latency, a crystal-clean Windows experience, and full rollback safety — 100% free forever."
+          </blockquote>
+          <div class="dev-chips">
+            <span class="dev-chip">⚡ Windows Kernel &amp; Registry Engineering</span>
+            <span class="dev-chip">🎮 GameLoop &amp; Competitive FPS Tuning</span>
+            <span class="dev-chip">🔐 Cybersecurity &amp; System Hardening</span>
+          </div>
+          <div class="dev-actions">
+            <a class="btn btn-youtube" href="https://youtube.com/@yahianadermahmoudtech" target="_blank" rel="noopener">▶ YouTube (@yahianadermahmoudtech)</a>
+            <a class="btn btn-discord" href="https://discord.gg/N3UdcMkabB" target="_blank" rel="noopener">💬 Join Discord Server</a>
+            <a id="devDl" class="btn btn-primary" href="https://github.com/YahyaNader/NR-Ultimate-Optimizer-Hub/releases/latest">⬇ Download Setup</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="sec">
+      <div class="sec-head">
+        <div class="sec-tag">FAQ</div>
+        <h2 data-en="Frequently Asked Questions" data-ar="الأسئلة الشائعة">Frequently Asked Questions</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary data-en="Will NR Ultimate Optimizer Hub get me banned in competitive games?" data-ar="هل الأداة ممكن تسبب بان في الألعاب؟">Will NR Ultimate Optimizer Hub get me banned in competitive games?</summary>
+          <p data-en="No — 0% ban risk. It only configures official Windows settings, power plans, registry priorities, and PCIe MSI interrupts. It never injects into or modifies game memory/files."
+             data-ar="لأ نهائياً — نسبة البان 0%. الأداة بتظبط إعدادات ويندوز وخطط الطاقة وأولويات الهاردوير الرسمية فقط ومبتلمسش ملفات الألعاب.">
+            No — 0% ban risk. It only configures official Windows settings, power plans, registry priorities, and PCIe MSI interrupts. It never injects into or modifies game memory/files.
+          </p>
+        </details>
+        <details class="faq-item">
+          <summary data-en="Can I revert all changes back to default Windows?" data-ar="هل أقدر أرجّع كل الإعدادات لوضع الويندوز الأصلي؟">Can I revert all changes back to default Windows?</summary>
+          <p data-en="Yes! Every registry tweak and service change is backed up automatically before applying, and you can click Revert All or use your System Restore Point anytime."
+             data-ar="أيوة 100%! كل تعديل في الريجستري والخدمات بيتعمله Backup تلقائي قبل التطبيق، وتقدر تدوس Revert All أو تستخدم نقطة الاستعادة في أي وقت.">
+            Yes! Every registry tweak and service change is backed up automatically before applying, and you can click Revert All or use your System Restore Point anytime.
+          </p>
+        </details>
+        <details class="faq-item">
+          <summary data-en="How do updates work when Yahia adds new features?" data-ar="إزاي بتوصل التحديثات الجديدة؟">How do updates work when Yahia adds new features?</summary>
+          <p data-en="The app automatically checks GitHub Releases on launch and downloads/installs the official Setup whenever a new update is published."
+             data-ar="الأداة بتشيّك تلقائياً على GitHub Releases أول ما تفتح وبتحمّل وتثبّت التحديث الجديد تلقائياً.">
+            The app automatically checks GitHub Releases on launch and downloads/installs the official Setup whenever a new update is published.
+          </p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p><strong style="color:white;">NR Ultimate Optimizer Hub</strong> — Developed by <strong style="color:white;">YahiaNaderMahmoud</strong></p>
+      <p style="margin-top:8px;">
+        <a href="https://youtube.com/@yahianadermahmoudtech" target="_blank">YouTube</a> •
+        <a href="https://discord.gg/N3UdcMkabB" target="_blank">Discord</a> •
+        <a href="https://github.com/YahyaNader/NR-Ultimate-Optimizer-Hub/releases/latest" target="_blank">Official Setup Release</a>
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    // Scroll Progress Bar
+    window.addEventListener('scroll', () => {
+      const h = document.documentElement;
+      const pct = (h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100;
+      document.getElementById('scrollBar').style.width = pct + '%';
+    });
+
+    // Live GitHub Releases API (Setup.exe ONLY)
+    (async function () {
+      try {
+        const res = await fetch('https://api.github.com/repos/YahyaNader/NR-Ultimate-Optimizer-Hub/releases/latest');
+        if (!res.ok) return;
+        const data = await res.json();
+        const asset = (data.assets || []).find(a => a.name.toLowerCase().endsWith('setup.exe'));
+        if (asset) {
+          ['navDl', 'heroDl', 'devDl'].forEach(id => {
+            const el = document.getElementById(id);
+            if (el) el.href = asset.browser_download_url;
+          });
+          document.getElementById('metaFile').textContent = asset.name;
+          document.getElementById('metaSize').textContent = (asset.size / 1048576).toFixed(2) + ' MB';
+          document.getElementById('metaDl').textContent = (asset.download_count || 0).toLocaleString();
+        }
+      } catch (e) {}
+    })();
+
+    // Copy SHA-256
+    document.getElementById('copySha').addEventListener('click', () => {
+      navigator.clipboard.writeText(document.getElementById('shaVal').textContent);
+      const b = document.getElementById('copySha');
+      b.textContent = '✅ Copied!';
+      setTimeout(() => b.textContent = '📋 Copy', 1800);
+    });
+
+    // Interactive Preview Tabs
+    const tabData = {
+      wallpapers: {
+        title: 'Live 4K Wallpapers Hub + System-Wide NR 4K Enforcement',
+        desc: 'Browse auto-updating Fresh Drops 4K wallpapers, switch to embedded 4kwallpapers.com right inside the app, view your local Downloads folder, or enforce the built-in NR Ultimate 4K wallpaper across Desktop, Lock Screen & Sign-In.',
+        list: ['Fresh Drops & Random 4K live feeds updated automatically', 'Embedded 4kwallpapers.com with Auto-Apply on Download', 'My Downloaded local gallery + 1-click Open Folder', 'System-Wide enforcement on Desktop, Lock Screen & Sign-In'],
+        visual: '<img src="nr-wallpaper.jpg" alt="NR Ultimate 4K Official Wallpaper" />'
+      },
+      tweaks: {
+        title: '103 Real Kernel, CPU, GPU, Network & FPS Maxxing Tweaks',
+        desc: 'Every single tweak reads its live Windows Registry state, automatically saves your original values before applying, and includes 1-click Select All, Recommended, FPS & SpeedUp Pack, and Revert All.',
+        list: ['NVIDIA Per-Core DPC, SILK Smoothness, DXGKrnl Zero Latency & AMD ULPS Off', 'BCD Dynamic Tick Off, IRQ8 Priority, CSRSS/DWM High Priority & GameLoop IFEO', 'USB 3.0 U1/U2 Link Power Off, NDIS Multi-Core RSS & QoS 100% Bandwidth', 'Automatic pre-tweak registry backup in C:\\NR-Ultimate-Suite'],
+        visual: '<div style="padding:20px;font-family:JetBrains Mono,monospace;font-size:12px;color:#34D399;line-height:1.9;">[ACTIVE] MMCSS Gaming Profile + Win32PrioritySeparation 0x26<br/>[ACTIVE] NVIDIA Per-CPU-Core DPC Routing (Multi-Core)<br/>[ACTIVE] BCD Dynamic Tick Off + Enhanced TSC Sync<br/>[ACTIVE] GameLoop / Valorant / CS2 Auto High CPU Priority<br/>[ACTIVE] USB 3.0 U1/U2 Link Power Savings Disabled<br/>[ACTIVE] NDIS Multi-Core RSS Offload (Off Core 0)</div>'
+      },
+      booster: {
+        title: 'Live Game Booster, Auto-Detect Tray Mode & Startup Manager',
+        desc: 'Minimize silently to the Windows System Tray. The instant GameLoop, Valorant, CS2, Fortnite or COD launches, NR Hub activates Game Boost automatically — and restores normal mode when you exit.',
+        list: ['Auto-Detect Running Games in System Tray (0% overhead)', 'Per-Game .exe Optimizer: Dedicated GPU + FSO Off + High CPU', '1-Click GameLoop Ultra, Steam Lite Mode & Discord Gaming Mode', 'Reversible Windows Startup & Autorun Manager'],
+        visual: '<div style="padding:20px;font-family:JetBrains Mono,monospace;font-size:12px;color:#00E5FF;line-height:1.9;">[AUTO-BOOST] Detected launch: aow_exe.exe (GameLoop)<br/>[POWER] Activated NR Ultimate Performance Plan<br/>[RAM] Standby List Purged (+1,890 MB Reclaimed)<br/>[PRIO] Elevated Game Process to HIGH Priority<br/>[SAFE] Discord, OBS & Anti-Cheat Kept Running</div>'
+      },
+      latency: {
+        title: 'Latency Lab, Visual PCIe MSI Manager & Before/After Card',
+        desc: 'Measure real OS kernel timer resolution & scheduling jitter, switch individual GPU/Network/USB PCIe controllers to MSI High Priority, and share your Before vs After benchmark card on Discord.',
+        list: ['Live NtQueryTimerResolution & 4-Second Scheduling Jitter Bench', 'Before vs After Snapshot saved across Windows Reboots', 'Per-Device PCIe MSI Interrupt Manager (GPU/NIC/USB/Audio)', 'Intel & AMD Ryzen BIOS Optimization Blueprint + Reboot to BIOS'],
+        visual: '<div style="padding:20px;font-family:JetBrains Mono,monospace;font-size:12px;color:#F59E0B;line-height:1.9;">🏆 BEFORE vs AFTER RESULTS (NR Ultimate Optimizer Hub)<br/>• Processes:  178 → 91 (-87)<br/>• RAM Used:   6.4 GB → 3.9 GB (-2.5 GB)<br/>• OS Timer:   15.63 ms → 0.50 ms<br/>• OS Jitter:  2.84 ms → 0.41 ms<br/>• NR Score:   18% → 96% (+78%)</div>'
+      },
+      cyber: {
+        title: 'CyberSec Quick Inspector & Smart Fastest DNS Benchmarker',
+        desc: 'Test 6 global gaming & security DNS providers on your exact connection and apply the fastest in 1 click, while auditing active TCP connections, listening ports, Hosts file, and Windows security posture.',
+        list: ['Live Latency Ranking: Cloudflare, Google, Quad9, AdGuard, ControlD, OpenDNS', '1-Click Apply Fastest DNS or Reset to DHCP', 'Live Active TCP Connections & Process PID Inspector', 'Cyber Security Score + Safe Hardening (SMBv1 Off, LLMNR Off, LSA PPL)'],
+        visual: '<div style="padding:20px;font-family:JetBrains Mono,monospace;font-size:12px;color:#38BDF8;line-height:1.9;">[DNS] 🏆 Cloudflare Gaming (1.1.1.1) — 11.2 ms (FASTEST)<br/>[DNS] Google Public DNS (8.8.8.8) — 15.8 ms<br/>[DNS] Quad9 Security (9.9.9.9) — 22.4 ms<br/>[CYBER] Security Score: 100% (Firewall ON • SMBv1 Blocked)<br/>[PORTS] 24 Active Established TCP Sockets Audited</div>'
+      }
+    };
+
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const d = tabData[btn.dataset.tab];
+        document.getElementById('pvTitle').textContent = d.title;
+        document.getElementById('pvDesc').textContent = d.desc;
+        document.getElementById('pvList').innerHTML = d.list.map(x => `<li>${x}</li>`).join('');
+        document.getElementById('pvVisual').innerHTML = d.visual;
+      });
+    });
+
+    // Bilingual EN / AR RTL Switcher
+    let isAr = false;
+    const langBtn = document.getElementById('langBtn');
+    langBtn.addEventListener('click', () => {
+      isAr = !isAr;
+      document.documentElement.lang = isAr ? 'ar' : 'en';
+      document.documentElement.dir = isAr ? 'rtl' : 'ltr';
+      langBtn.textContent = isAr ? 'English' : 'العربية';
+      document.querySelectorAll('[data-en][data-ar]').forEach(el => {
+        el.textContent = el.getAttribute(isAr ? 'data-ar' : 'data-en');
+      });
+    });
+  </script>
+</body>
+</html>

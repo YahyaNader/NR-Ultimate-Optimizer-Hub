@@ -6,10 +6,13 @@
 
 ---
 
-## 📥 Download
-👉 Go to the **[Releases](../../releases/latest)** section on the right and download **`NR-Ultimate-Optimizer-Hub-Setup.exe`** (Official Windows Installer) or **`NR-Ultimate-Optimizer-Hub.exe`** (Portable).
+## 🌐 Official Website
+👉 **[Visit Official Website](https://yahyanader.github.io/NR-Ultimate-Optimizer-Hub/)**
 
-> **Note:** This public repository hosts **official compiled releases and automatic updates only** (source code is kept private).
+## 📥 Download Official Setup Installer
+👉 Go to **[Latest Release](../../releases/latest)** and download **`NR-Ultimate-Optimizer-Hub-Setup.exe`**.
+
+> **Note:** Official compiled Setup installer and website only (source code is kept private).
 
 ---
 
