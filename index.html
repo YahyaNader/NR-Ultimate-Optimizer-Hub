@@ -902,24 +902,24 @@
 
           <ul class="vt-reasons">
             <li>
-              <strong data-en="1. Unsigned Independent Setup Installer" data-ar="1. برنامج تثبيت مستقل بدون شهادة مدفوعة (Unsigned)">1. Unsigned Independent Setup Installer</strong>
-              <span data-en="Commercial EV Code-Signing certificates cost $400+/year. SecureAge uses an ultra-strict static AI model that flags almost any unsigned freeware installer."
-                    data-ar="شهادات التوقيع الرقمي بتكلف مئات الدولارات سنوياً، ومحرك SecureAge بيستخدم ذكاء اصطناعي حساس جداً بيعمل إنذار تلقائي على أي ملف EXE مجاني مش متوقع بشهادة مدفوعة.">
-                Commercial EV Code-Signing certificates cost $400+/year. SecureAge uses an ultra-strict static AI model that flags almost any unsigned freeware installer.
+              <strong data-en="1. Unsigned Freeware Setup Installer" data-ar="1. برنامج تثبيت مجاني مستقل (Unsigned)">1. Unsigned Freeware Setup Installer</strong>
+              <span data-en="Commercial EV Code-Signing certificates cost $400+/year. SecureAge uses an automated static AI scanner that routinely flags almost any unsigned freeware Windows installer."
+                    data-ar="شهادات التوقيع الرقمي المدفوعة بتكلف مئات الدولارات سنوياً، ومحرك SecureAge بيستخدم فحص آلي حساس جداً بيعمل إنذار تلقائي على أغلب البرامج المجانية اللي مش معاها شهادة مدفوعة.">
+                Commercial EV Code-Signing certificates cost $400+/year. SecureAge uses an automated static AI scanner that routinely flags almost any unsigned freeware Windows installer.
               </span>
             </li>
             <li>
-              <strong data-en="2. Single-File Overlay & Anti-Tamper Protection" data-ar="2. حزمة Setup مدمجة + حماية الكود من السرقة">2. Single-File Overlay &amp; Anti-Tamper Protection</strong>
-              <span data-en="The Setup bundles the protected optimizer inside one single file (overlay) with code obfuscation to stop piracy/tampering. Static ML engines often mark obfuscated single-file installers as suspicious."
-                    data-ar="ملف الـ Setup بيدمج البرنامج المحمي والمشفر ضد السرقة والهندسة العكسية في ملف واحد، ومحركات الذكاء الاصطناعي الثابتة بتعتبر أي تشفير للحماية كود غير معروف فتطلع إنذار كاذب.">
-                The Setup bundles the protected optimizer inside one single file (overlay) with code obfuscation to stop piracy/tampering. Static ML engines often mark obfuscated single-file installers as suspicious.
+              <strong data-en="2. Standalone Single-File Setup Package" data-ar="2. ملف تثبيت شامل في ملف واحد">2. Standalone Single-File Setup Package</strong>
+              <span data-en="NR-Ultimate-Optimizer-Hub-Setup.exe packs everything cleanly into one fast 1-click installer. Minor static scanners frequently flag self-extracting single-file installers as unknown."
+                    data-ar="ملف الـ Setup بيجمع التثبيت بالكامل في ملف واحد سريع وخفيف عشان يشتغل بضغطة واحدة، وبعض محركات الفحص الصغيرة بتطلع تنبيه تلقائي على أي ملف Setup مضغوط.">
+                NR-Ultimate-Optimizer-Hub-Setup.exe packs everything cleanly into one fast 1-click installer. Minor static scanners frequently flag self-extracting single-file installers as unknown.
               </span>
             </li>
             <li>
-              <strong data-en="3. Legitimate Admin System & Registry Optimization" data-ar="3. تعديل رسمي للريجستري والخدمات كـ Administrator">3. Legitimate Admin System &amp; Registry Optimization</strong>
-              <span data-en="Just like Chris Titus WinUtil or Winaero Tweaker, Windows optimizers require Administrator privileges to tune Registry keys, Services, and Power Plans — which triggers static heuristics on minor engines."
-                    data-ar="زي أي أداة تحسين ويندوز مشهورة، البرنامج بيحتاج صلاحيات Administrator لتعديل الريجستري والخدمات وخطط الطاقة، وده بيخلي المحركات الصغيرة تطلّع تحذير احترازي غير حقيقي.">
-                Just like Chris Titus WinUtil or Winaero Tweaker, Windows optimizers require Administrator privileges to tune Registry keys, Services, and Power Plans — which triggers static heuristics on minor engines.
+              <strong data-en="3. Legitimate Admin System & Registry Optimization" data-ar="3. تعديل رسمي لإعدادات الويندوز والريجستري">3. Legitimate Admin System &amp; Registry Optimization</strong>
+              <span data-en="Just like other popular Windows optimizers, NR Ultimate Optimizer Hub requires Administrator privileges to tune official Windows Registry keys, Services, and Power Plans — which triggers static heuristics on minor engines."
+                    data-ar="زي أي أداة تحسين ويندوز معروفة، البرنامج بيحتاج صلاحيات Administrator لتظبيط الريجستري والخدمات وخطط الطاقة الرسمية، وده بيخلي المحركات الصغيرة تطلّع تحذير احترازي غير حقيقي.">
+                Just like other popular Windows optimizers, NR Ultimate Optimizer Hub requires Administrator privileges to tune official Windows Registry keys, Services, and Power Plans — which triggers static heuristics on minor engines.
               </span>
             </li>
           </ul>
@@ -959,7 +959,7 @@
         </p>
       </div>
 
-      <div class="yt-grid">
+      <div class="yt-grid" id="ytGrid">
         <a class="yt-card" href="https://www.youtube.com/watch?v=wmM5Fw5X68Q" target="_blank" rel="noopener">
           <div class="yt-thumb">
             <img src="https://i.ytimg.com/vi/wmM5Fw5X68Q/hqdefault.jpg" alt="GameLoop 120 FPS & HDR" loading="lazy" />
@@ -1038,9 +1038,9 @@
       <div class="faq-list">
         <details class="faq-item" open>
           <summary data-en="Why does 1 antivirus engine (SecureAge) flag the Setup on VirusTotal?" data-ar="ليه محرك واحد بس (SecureAge) بيطلع تحذير على VirusTotal؟">Why does 1 antivirus engine (SecureAge) flag the Setup on VirusTotal?</summary>
-          <p data-en="It is a textbook False Positive. All 67 major engines — Microsoft Defender, Kaspersky, BitDefender, ESET, Avast, AVG, and Malwarebytes — confirm 100% Clean (Undetected). SecureAge uses an overly sensitive AI model that flags almost any unsigned independent installer that uses code protection or modifies Windows settings."
-             data-ar="ده إنذار كاذب (False Positive) معروف جداً. كل الـ 67 محرك الكبار زي Microsoft Defender وKaspersky وBitDefender وESET وAvast وMalwarebytes أكدوا إنه سليم 100%. محرك SecureAge بس بيطلع تحذير تلقائي لأي Setup مجاني مش متوقع بشهادة مدفوعة وفيه حماية تشفير وتعديلات ريجستري.">
-            It is a textbook False Positive. All 67 major engines — Microsoft Defender, Kaspersky, BitDefender, ESET, Avast, AVG, and Malwarebytes — confirm 100% Clean (Undetected). SecureAge uses an overly sensitive AI model that flags almost any unsigned independent installer that uses code protection or modifies Windows settings.
+          <p data-en="It is a textbook False Positive. All 67 major engines — Microsoft Defender, Kaspersky, BitDefender, ESET, Avast, AVG, and Malwarebytes — confirm 100% Clean (Undetected). SecureAge uses an automated AI scanner that flags almost any unsigned freeware Windows optimizer."
+             data-ar="ده إنذار كاذب (False Positive) طبيعي ومعروف جداً. كل الـ 67 محرك الكبار زي Microsoft Defender وKaspersky وBitDefender وESET وAvast وMalwarebytes أكدوا إنه سليم 100%. محرك SecureAge بس بيطلع تنبيه آلي على أغلب برامج التحسين المجانية اللي مش معاها شهادة مدفوعة.">
+            It is a textbook False Positive. All 67 major engines — Microsoft Defender, Kaspersky, BitDefender, ESET, Avast, AVG, and Malwarebytes — confirm 100% Clean (Undetected). SecureAge uses an automated AI scanner that flags almost any unsigned freeware Windows optimizer.
           </p>
         </details>
         <details class="faq-item">
@@ -1165,6 +1165,46 @@
           document.getElementById('metaSize').textContent = (asset.size / 1048576).toFixed(2) + ' MB';
           document.getElementById('metaDl').textContent = (asset.download_count || 0).toLocaleString();
         }
+      } catch (e) {}
+    })();
+
+    // Live Auto-Updating YouTube Channel Feed (@yahianadermahmoudtech)
+    (async function () {
+      try {
+        const res = await fetch('https://api.rss2json.com/v1/api.json?rss_url=' + encodeURIComponent('https://www.youtube.com/feeds/videos.xml?channel_id=UCQN-l5cGjgCgHtTXKSFfsOg'));
+        if (!res.ok) return;
+        const data = await res.json();
+        if (data.status !== 'ok' || !Array.isArray(data.items) || data.items.length === 0) return;
+        const grid = document.getElementById('ytGrid');
+        if (!grid) return;
+        grid.innerHTML = '';
+        data.items.slice(0, 4).forEach(item => {
+          const m = (item.link || '').match(/(?:v=|shorts\/)([A-Za-z0-9_-]{11})/);
+          const vid = m ? m[1] : '';
+          const thumb = vid ? `https://i.ytimg.com/vi/${vid}/hqdefault.jpg` : (item.thumbnail || '');
+          const a = document.createElement('a');
+          a.className = 'yt-card';
+          a.href = item.link || 'https://youtube.com/@yahianadermahmoudtech';
+          a.target = '_blank';
+          a.rel = 'noopener';
+          const thumbWrap = document.createElement('div');
+          thumbWrap.className = 'yt-thumb';
+          const img = document.createElement('img');
+          img.src = thumb;
+          img.alt = item.title || 'YouTube Video';
+          img.loading = 'lazy';
+          const play = document.createElement('div');
+          play.className = 'yt-play';
+          play.textContent = '▶';
+          thumbWrap.appendChild(img);
+          thumbWrap.appendChild(play);
+          const body = document.createElement('div');
+          body.className = 'yt-body';
+          body.textContent = item.title || 'Watch on YouTube';
+          a.appendChild(thumbWrap);
+          a.appendChild(body);
+          grid.appendChild(a);
+        });
       } catch (e) {}
     })();
 
