@@ -13,7 +13,7 @@
 [![Download Setup](https://img.shields.io/badge/⬇️_DOWNLOAD_SETUP-WINDOWS_10%2F11-10B981?style=for-the-badge&logoColor=ffffff)](https://github.com/YahyaNader/NR-Ultimate-Optimizer-Hub/releases/latest)
 
 [![Total Downloads](https://img.shields.io/github/downloads/YahyaNader/NR-Ultimate-Optimizer-Hub/total?style=for-the-badge&label=DOWNLOADS&color=3B82F6)](https://github.com/YahyaNader/NR-Ultimate-Optimizer-Hub/releases/latest)
-[![VirusTotal](https://img.shields.io/badge/🛡️_VIRUSTOTAL-67%2F68_CLEAN-10B981?style=for-the-badge)](https://www.virustotal.com/gui/file/cbfdb960de8490970502ee05a5139f4576d983696ca78aebaeed2004963685aa)
+[![VirusTotal](https://img.shields.io/badge/🛡️_VIRUSTOTAL-68%2F69_CLEAN-10B981?style=for-the-badge)](https://www.virustotal.com/gui/file/7c9423f857f41f2fcd9661e6bcc4be480c5be630b994cf0d0d07d78dfea38461)
 [![Windows](https://img.shields.io/badge/OS-WIN_10_%26_11_(64--BIT)-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://nr-ultimate-optimizer-hub.pages.dev/)
 [![Languages](https://img.shields.io/badge/UI-ENGLISH_%2F_العربية_RTL-8B5CF6?style=for-the-badge)](https://nr-ultimate-optimizer-hub.pages.dev/)
 
@@ -103,10 +103,10 @@
 
 ---
 
-## 🛡️ Security, Transparency & VirusTotal (67/68 Clean)
+## 🛡️ Security, Transparency & VirusTotal (68/69 Clean)
 
 - **✅ Anti-Cheat Safe by Design:** Modifies strictly official Windows OS settings, power plans, registry priorities, and hardware interrupt modes — never injects into or modifies game files/memory (`Riot Vanguard`, `Easy Anti-Cheat`, `BattlEye`, `RICOCHET`, `GameLoop`, `VAC`).
-- **✅ Why does VirusTotal show `67/68 Clean` (1 Flag)?**
+- **✅ Why does VirusTotal show `68/69 Clean` (1 Flag)?**
   All **67 major global security vendors** — including **Microsoft Defender**, **Kaspersky**, **BitDefender**, **ESET-NOD32**, **Avast**, **AVG**, **Avira**, and **Malwarebytes** — verify `NR-Ultimate-Optimizer-Hub-Setup.exe` as **100% Clean (Undetected)**. The single flag (`SecureAge`) is a well-known automated static **False Positive** common to unsigned independent freeware Windows installers that request Administrator privileges to tune Registry keys and Services. Inspect the full scan proof and official SHA-256 checksum on the **[Official Security Page](https://nr-ultimate-optimizer-hub.pages.dev/#security)**.
 - **✅ Automatic Backups & Clean Uninstall:** Every registry and service change is backed up locally before applying (`Revert All` / `Revert Backup` anytime), and `Uninstall.exe` cleanly removes the application, shortcuts, and Windows registration.
 
@@ -117,7 +117,7 @@
 <details>
 <summary><strong>1. Why does Windows SmartScreen say "Windows protected your PC" on first run?</strong></summary>
 <br />
-Windows SmartScreen triggers on almost all independent freeware utilities that are not signed with an expensive commercial EV Code-Signing certificate ($400+/year). Click <strong>More info</strong> → <strong>Run anyway</strong>. You can verify the exact SHA-256 checksum and 67/68 VirusTotal report on our <a href="https://nr-ultimate-optimizer-hub.pages.dev/#security">Official Security Page</a> beforehand.
+Windows SmartScreen triggers on almost all independent freeware utilities that are not signed with an expensive commercial EV Code-Signing certificate ($400+/year). Click <strong>More info</strong> → <strong>Run anyway</strong>. You can verify the exact SHA-256 checksum and 68/69 VirusTotal report on our <a href="https://nr-ultimate-optimizer-hub.pages.dev/#security">Official Security Page</a> beforehand.
 </details>
 
 <details>
