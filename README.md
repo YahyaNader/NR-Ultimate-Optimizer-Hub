@@ -2,105 +2,152 @@
 
 <br />
 
-# ⚡ NR ULTIMATE OPTIMIZER HUB
+# ⚡ NR Ultimate Optimizer Hub
 
-### **All-in-One Windows Optimization • Low Latency • Clean OS & Max FPS**
-**Engineered by [Yahia Nader Mahmoud](https://youtube.com/@yahianadermahmoudtech)**
+### **All-in-One Windows 10 & 11 System Optimization, Latency & Maintenance Utility**
+**OS-Level Tweaks • Anti-Cheat Safe • Automatic Pre-Change Backups • Bilingual (EN / AR RTL)**
 
 <br />
 
 [![Official Website](https://img.shields.io/badge/🌐_OFFICIAL_WEBSITE-VISIT_NOW-00E5FF?style=for-the-badge&logoColor=000000)](https://nr-ultimate-optimizer-hub.pages.dev/)
 [![Download Setup](https://img.shields.io/badge/⬇️_DOWNLOAD_SETUP-WINDOWS_10%2F11-10B981?style=for-the-badge&logoColor=ffffff)](https://github.com/YahyaNader/NR-Ultimate-Optimizer-Hub/releases/latest)
 
-[![Latest Release](https://img.shields.io/github/v/release/YahyaNader/NR-Ultimate-Optimizer-Hub?style=for-the-badge&label=VERSION&color=6366F1)](https://github.com/YahyaNader/NR-Ultimate-Optimizer-Hub/releases/latest)
 [![Total Downloads](https://img.shields.io/github/downloads/YahyaNader/NR-Ultimate-Optimizer-Hub/total?style=for-the-badge&label=DOWNLOADS&color=3B82F6)](https://github.com/YahyaNader/NR-Ultimate-Optimizer-Hub/releases/latest)
 [![VirusTotal](https://img.shields.io/badge/🛡️_VIRUSTOTAL-67%2F68_CLEAN-10B981?style=for-the-badge)](https://www.virustotal.com/gui/file/cbfdb960de8490970502ee05a5139f4576d983696ca78aebaeed2004963685aa)
 [![Windows](https://img.shields.io/badge/OS-WIN_10_%26_11_(64--BIT)-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://nr-ultimate-optimizer-hub.pages.dev/)
+[![Languages](https://img.shields.io/badge/UI-ENGLISH_%2F_العربية_RTL-8B5CF6?style=for-the-badge)](https://nr-ultimate-optimizer-hub.pages.dev/)
 
 [![YouTube](https://img.shields.io/badge/YouTube-@yahianadermahmoudtech-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@yahianadermahmoudtech)
 [![Discord](https://img.shields.io/badge/Discord-Join_Official_Server-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/N3UdcMkabB)
 
 <br />
 
-<!-- ضع رابط صورة الواجهة هنا -->
-<!-- ![NR Ultimate Optimizer Hub Dashboard](https://raw.githubusercontent.com/YahyaNader/NR-Ultimate-Optimizer-Hub/main/assets/preview.png) -->
+<img src="https://nr-ultimate-optimizer-hub.pages.dev/app-preview.png" alt="NR Ultimate Optimizer Hub — System Command Center Dashboard" width="960" />
 
 </div>
 
 ---
 
-## 🚀 Quick Start (60 Seconds)
+## 📌 At a Glance
 
-1. **Download:** Grab **`NR-Ultimate-Optimizer-Hub-Setup.exe`** from **[Latest Release](https://github.com/YahyaNader/NR-Ultimate-Optimizer-Hub/releases/latest)** or the **[Official Website](https://nr-ultimate-optimizer-hub.pages.dev/)**.
-2. **Install & Auto-Backup:** Run the installer once. Before applying any tweak or service change, the hub automatically backs up your original Windows values.
-3. **Boost & Play:** Minimize to the **System Tray** so Auto Game Booster activates automatically whenever you launch a game — with **built-in auto-updates**.
+| 📦 Official Apps | ⚡ Kernel & FPS Tweaks | ⚙️ Audited Services | 🛡️ AppX Debloater | 🔧 WIN_FIX Tools | 🌐 Interface |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| **145** | **103** | **44** | **50** | **22** | **EN / AR (RTL)** |
 
 ---
 
-## 📊 Measured System Impact (Before vs After)
+## 🚀 Quick Start (60 Seconds)
 
-*Sample benchmark results on a typical Windows 11 desktop; exact numbers vary by hardware and installed background apps.*
+1. **Download Official Setup:** Download **`NR-Ultimate-Optimizer-Hub-Setup.exe`** from **[Latest Release](https://github.com/YahyaNader/NR-Ultimate-Optimizer-Hub/releases/latest)** or the **[Official Website](https://nr-ultimate-optimizer-hub.pages.dev/)**.
+2. **Install & Snapshot Baseline:** Run the Setup once. Optionally capture a **Before Snapshot** in *Latency Lab* and create a **Windows Restore Point** directly from the Dashboard.
+3. **Apply & Monitor:** Choose a 1-click profile (*Balanced*, *Pro Gaming + GameLoop*, or *Extreme Plus*) or toggle individual tweaks. Minimize silently to the **System Tray** so Auto Game Boost & Auto-RAM Guard stay active with zero clutter.
 
-| Metric | 🔴 Stock Windows | 🟢 NR Ultimate Optimizer Hub |
+---
+
+## 🏆 Why One Hub Instead of 8+ Separate Tools?
+
+| Capability | Stock Windows | Typical Script / Tweaker | ⚡ NR Ultimate Optimizer Hub |
+| :--- | :---: | :---: | :---: |
+| **Pre-Change Registry & Services Backup** | ❌ | ⚠️ Rare / Manual | ✅ **Automatic JSON Backups + 1-Click Revert** |
+| **Real-Time Telemetry & Jitter Lab** | ❌ | ❌ | ✅ **Live CPU/GPU/Timer + 4s Jitter + Before/After Card** |
+| **Per-Device PCIe MSI Interrupt Manager** | ❌ | ❌ | ✅ **Visual GPU / NIC / USB / Audio MSI Controls** |
+| **Auto-Detect Game Booster (System Tray)** | ❌ | ❌ | ✅ **GameLoop, Valorant, CS2, Fortnite, COD + Startup Mgr** |
+| **Revo-Style Deep Root Uninstaller** | ❌ | ❌ | ✅ **Win32 + AppX 4-Phase Root Clean + Force Remove** |
+| **Smart DNS Benchmarker & CyberSec Audit** | ❌ | ❌ | ✅ **6 Global DNS Latency Rank + Live TCP Ports & Hosts** |
+| **Native Standby RAM Auto-Guard (>75%)** | ❌ | ❌ | ✅ **WinAPI Standby Purge + Temp/Shader Cleaner** |
+| **Instant Global Search (`Ctrl + K`)** | ❌ | ❌ | ✅ **Jump to Any Tweak, App, Service or Action Instantly** |
+| **Full English & Arabic (RTL) Switching** | ❌ | ❌ | ✅ **Complete 1-Click Bilingual UI** |
+
+---
+
+## ⚡ All 13 Modules Included
+
+| Module | Engineering Scope & Capabilities |
+| :--- | :--- |
+| **📊 System Command Center & `Ctrl+K` Quick Pulse** | Live CPU load, GPU temperature/load, Kernel Timer resolution, TRIM/HAGS/SecureBoot health checks, NR Optimization Score, 3 reversible 1-click profiles, live YouTube tutorials feed, and instant `Ctrl+K` command search. |
+| **⚡ Kernel, CPU, GPU & Network Tweaks (103)** | Live registry read-back across 103 audited tweaks: MMCSS Gaming, `Win32PrioritySeparation` selector (`2`/`26`/`38`/`42`), BCD Dynamic Tick, NVIDIA Per-Core DPC routing, DXGKrnl latency tolerance, AMD ULPS off, USB 3.0 U1/U2 link power off, NDIS multi-core RSS, QoS 100%, and SpeedUp/FPS packs. |
+| **🎮 Auto Game Booster, Launchers & Startup** | Silent **System Tray** monitor that auto-detects running games (`GameLoop`, `Valorant`, `CS2`, `Fortnite`, `COD`, `GTA V`) to activate Ultimate Power + Standby RAM purge + High priority — plus per-game `.exe` GPU/FSO optimizer, GameLoop Ultra, Steam Lite, Discord Gaming Mode & reversible Startup Manager. |
+| **📦 Official WinGet App Installer (145 Apps)** | Silent installation across 9 categories (*Browsers, Gaming & Emulators, Runtimes, Utilities, Audio, Media, Dev & Code, CyberSec & VPN, Office & Chat*), 5 curated 1-click presets, Installed scanner, Bulk Update All, and JSON selection export/import. |
+| **🗑️ Deep Root Uninstaller** | Scans all Win32 (x64/x86/User) programs and Microsoft Store AppX packages. Executes 4-phase root removal: terminates locked processes, runs uninstaller/deprovisions AppX, and cleans leftover directories, `AppData`, shortcuts & orphaned registry keys. |
+| **🎯 Latency Lab, PCIe MSI & BIOS Blueprint** | Live `NtQueryTimerResolution` reader, 4-second OS scheduling jitter & gaming ping test, persistent **Before vs After** benchmark card (with Discord copy), visual per-device **PCIe MSI Manager**, and Intel/AMD BIOS optimization checklist + 1-click Reboot to UEFI/BIOS. |
+| **🔐 CyberSec Inspector & Smart Fastest DNS** | Benchmarks 6 global DNS providers (*Cloudflare, Google, Quad9, AdGuard, ControlD, OpenDNS*) on your exact line with 1-click Apply/DHCP Reset, monitors active TCP Established/Listening ports & PIDs, inspects `hosts`, and runs a Windows security posture audit. |
+| **⚙️ Audited Windows Services Manager (44)** | Individual checkboxes, *Safe Gaming*, *Xbox Only*, *Disable All Safe*, and *Enable All* backed by exact original startup-type snapshots (`BrokerInfrastructure` & `FontCache` protected). |
+| **🛡️ Privacy, Defender, Update & Debloater (50)** | 50-package Microsoft & OEM AppX Debloater with `Deprovisioned` anti-reinstall registry keys (Store, Calculator, Notepad, Paint & WebView2 protected), plus reversible Windows Defender & Windows Update controls. |
+| **🧹 Standby RAM Engine & Desktop Right-Click** | Real WinAPI Standby RAM purge, automatic **>75% Smart Auto-RAM Guard**, DirectX/NVIDIA shader & temp cache cleaner, and a removable 6-tool Desktop Right-Click menu (*Kill Not Responding, Reduce RAM + Temp, Power Options, Control Panel, CMD Admin, PowerShell Admin*). |
+| **🖼️ Live 4K Wallpapers Hub** | Auto-updating 4K Fresh Drops / Top / Random feeds, category filters, embedded `4kwallpapers.com` browser with Auto-Apply on download, *My Downloaded* local gallery, and System-Wide 4K enforcement (Desktop, Lock Screen & Sign-In). |
+| **🔧 WIN_FIX Repair & Backup Center (22 Tools)** | Categorized maintenance suite: `SFC /scannow`, `DISM` (`CheckHealth`/`ScanHealth`/`RestoreHealth`/`StartComponentCleanup`), `CHKDSK`, SSD TRIM, Winsock/TCP/DNS/Firewall resets, Windows Update & Store repair, Icon Cache rebuild, Event Logs clear, and WinRE/BIOS boot tools. |
+| **🔄 Built-In Automatic Updates** | Automatically checks GitHub Releases on startup and seamlessly installs official updates via the Setup installer. |
+
+---
+
+## 📊 Sample System Benchmark (Before vs After)
+
+| Metric | 🔴 Stock Windows 11 | 🟢 After Optimization |
 | :--- | :---: | :---: |
 | **⏱️ Kernel Timer Resolution** | `15.63 ms` | **`0.50 ms`** |
 | **🎯 OS Scheduling Jitter** | `2.84 ms` | **`0.41 ms`** |
 | **⚙️ Background Processes** | `178 procs` | **`91 procs`** |
 | **🧠 Idle RAM Footprint** | `6.4 GB` | **`3.9 GB`** |
-| **🛡️ Anti-Cheat Compatibility** | Standard | **`OS-Level Only (No Game Injection)`** |
+| **🛡️ Anti-Cheat Compatibility** | Standard | **`OS-Level Only • Anti-Cheat Safe`** |
+
+> *Note: Figures above reflect a representative Windows 11 (64-bit) desktop test bench. Actual results vary depending on CPU/GPU hardware, RAM capacity, OS build, and installed background applications.*
 
 ---
 
-## ⚡ All-in-One Modules Included
+## 💻 System Requirements
 
-| Module | What You Get |
-| :--- | :--- |
-| **⚡ Kernel, CPU, GPU & FPS Maxxing** | **103 audited reversible tweaks** covering MMCSS Gaming, Win32PrioritySeparation, BCD Dynamic Tick, NVIDIA Per-Core DPC, DXGKrnl latency, USB 3.0 link power off, NDIS RSS & SpeedUp pack. |
-| **🎮 Auto Game Booster & Tray** | Runs silently in the **System Tray**, auto-detects **GameLoop, Valorant, CS2, Fortnite & COD** to engage High Performance + Standby RAM Purge automatically, plus Startup Manager, Steam Lite & Discord Gaming Mode. |
-| **📦 Official App Installer** | **145 official apps** via WinGet across 9 categories with 1-click presets (`Gamer`, `Creator`, `Dev`, `CyberSec`) and bulk update-all. |
-| **🗑️ Deep Root Uninstaller** | Full removal for Win32 & Microsoft Store AppX software — kills locked processes and cleans leftover folders, AppData, shortcuts & orphan registry entries. |
-| **🎯 Latency Lab, PCIe MSI & BIOS** | Real-time Kernel Timer & 4-second Jitter test, **Before vs After** benchmark card, per-device **PCIe MSI Manager**, and Intel/AMD BIOS optimization guide. |
-| **🔐 CyberSec & Fastest DNS** | Benchmarks **6 global gaming/security DNS providers** with 1-click Apply/Reset, monitors live active TCP ports & PIDs, inspects Hosts, and scores Windows security. |
-| **⚙️ Services & AppX Debloater** | **44 audited Windows services** with exact original startup backup, **50-package anti-reinstall AppX Debloater**, plus Windows Defender & Windows Update controls. |
-| **🧹 Standby RAM & Right-Click Pack** | Real Standby RAM Purge, automatic **>75% Smart RAM Guard**, GPU shader/temp cleaner, and a 6-tool Desktop Right-Click Menu (with 1-click remove). |
-| **🖼️ Live 4K Wallpapers Hub** | Auto-updating 4K Fresh Drops, embedded `4kwallpapers.com`, local Downloads gallery & System-Wide 4K Wallpaper enforcement. |
-| **🔧 WIN_FIX Repair Center** | **22 system repair tools** covering SFC/DISM, Network Stack, Windows Update, Store & Disk diagnostics. |
+- **OS:** Windows 10 (64-bit) or Windows 11 (64-bit) — Home, Pro, or Enterprise
+- **Privileges:** Administrator elevation (requested automatically on launch for OS-level tuning)
+- **Hardware:** Desktop & Laptop supported (Intel & AMD CPUs; NVIDIA, AMD & Intel GPUs; laptop-safe power guardrails included)
 
 ---
 
-## 🛡️ Safety, Transparency & Verification
+## 🛡️ Security, Transparency & VirusTotal (67/68 Clean)
 
-- **✅ Anti-Cheat Safe Design:** Works purely through official Windows configuration, power plans, and hardware interrupt priorities — does not modify, hook, or inject into game files (`Vanguard`, `EAC`, `BattlEye`, `RICOCHET`, `GameLoop`, `VAC`).
-- **✅ Verified on VirusTotal (67/68 Clean):** All **67 major engines** (Microsoft Defender, Kaspersky, BitDefender, ESET, Avast, AVG, Avira, Malwarebytes) report `0 threats`. The single flag is a common heuristic false positive for unsigned system-utility installers. View the full report on the **[Official Website](https://nr-ultimate-optimizer-hub.pages.dev/#security)**.
-- **✅ Full Rollback & Clean Uninstall:** Every registry and service tweak is backed up before applying, and `Uninstall.exe` cleanly removes the application and shortcuts whenever you want.
+- **✅ Anti-Cheat Safe by Design:** Modifies strictly official Windows OS settings, power plans, registry priorities, and hardware interrupt modes — never injects into or modifies game files/memory (`Riot Vanguard`, `Easy Anti-Cheat`, `BattlEye`, `RICOCHET`, `GameLoop`, `VAC`).
+- **✅ Why does VirusTotal show `67/68 Clean` (1 Flag)?**
+  All **67 major global security vendors** — including **Microsoft Defender**, **Kaspersky**, **BitDefender**, **ESET-NOD32**, **Avast**, **AVG**, **Avira**, and **Malwarebytes** — verify `NR-Ultimate-Optimizer-Hub-Setup.exe` as **100% Clean (Undetected)**. The single flag (`SecureAge`) is a well-known automated static **False Positive** common to unsigned independent freeware Windows installers that request Administrator privileges to tune Registry keys and Services. Inspect the full scan proof and official SHA-256 checksum on the **[Official Security Page](https://nr-ultimate-optimizer-hub.pages.dev/#security)**.
+- **✅ Automatic Backups & Clean Uninstall:** Every registry and service change is backed up locally before applying (`Revert All` / `Revert Backup` anytime), and `Uninstall.exe` cleanly removes the application, shortcuts, and Windows registration.
 
 ---
 
-## ❓ Frequently Asked Questions
+## ❓ Frequently Asked Questions (FAQ)
 
 <details>
-<summary><b>Windows SmartScreen showed a warning when running the installer. Why?</b></summary>
+<summary><strong>1. Why does Windows SmartScreen say "Windows protected your PC" on first run?</strong></summary>
 <br />
-This is normal for independent, newly released installers that don't use an expensive EV code-signing certificate. Click <b>More info → Run anyway</b> after verifying the file hash against the VirusTotal link above.
+Windows SmartScreen triggers on almost all independent freeware utilities that are not signed with an expensive commercial EV Code-Signing certificate ($400+/year). Click <strong>More info</strong> → <strong>Run anyway</strong>. You can verify the exact SHA-256 checksum and 67/68 VirusTotal report on our <a href="https://nr-ultimate-optimizer-hub.pages.dev/#security">Official Security Page</a> beforehand.
 </details>
 
 <details>
-<summary><b>Can I revert changes if something doesn't feel right?</b></summary>
+<summary><strong>2. How do I revert all tweaks and services back to default Windows?</strong></summary>
 <br />
-Yes. Before applying any tweak or disabling a service, the hub saves your original Windows values so you can restore defaults at any time.
+Before applying any change, NR Ultimate Optimizer Hub automatically backs up your exact original Registry values and Service startup types. Click <strong>↩️ Revert All</strong> (in Kernel &amp; Tweaks), <strong>↩️ Revert Backup</strong> (in Services), or restore your Windows System Restore Point. To remove the utility completely, run <code>Uninstall.exe</code> or uninstall via Windows <strong>Apps &amp; Features</strong>.
 </details>
 
 <details>
-<summary><b>Which Windows versions are supported?</b></summary>
+<summary><strong>3. Which Windows versions and hardware are supported?</strong></summary>
 <br />
-Windows 10 and Windows 11 (64-bit).
+Supports <strong>Windows 10 (64-bit)</strong> and <strong>Windows 11 (64-bit)</strong> on both Desktops and Laptops (Intel &amp; AMD CPUs, NVIDIA / AMD / Intel GPUs). Power &amp; C-State optimizations are desktop-aware so laptop battery behavior stays safe.
+</details>
+
+<details>
+<summary><strong>4. Will any preset break Bluetooth, Printers, Wi-Fi, or Microsoft Store?</strong></summary>
+<br />
+No. Essential OS components (Microsoft Store, Calculator, Notepad, Paint, WebView2, Audio, Wi-Fi, and critical OS services) are protected by default. Peripheral services like Bluetooth and Print Spooler are isolated under a <em>Peripherals (Caution)</em> category and are never disabled by safe gaming presets.
+</details>
+
+<details>
+<summary><strong>5. How do updates work when new features are released?</strong></summary>
+<br />
+On startup, the utility checks official GitHub Releases automatically. Whenever a new update is published, it notifies you and downloads/installs the updated official Setup seamlessly while keeping your existing backups intact.
 </details>
 
 ---
 
 <div align="center">
 
-### 👨‍💻 Engineered by **Yahia Nader Mahmoud**
+### 👨‍💻 Developed by **Yahia Nader Mahmoud**
 *Windows Optimization Specialist • Tech YouTuber • Cybersecurity Enthusiast*
 
 **[🌐 Official Website](https://nr-ultimate-optimizer-hub.pages.dev/)** • **[▶️ YouTube](https://youtube.com/@yahianadermahmoudtech)** • **[💬 Discord](https://discord.gg/N3UdcMkabB)** • **[📥 Download Setup](https://github.com/YahyaNader/NR-Ultimate-Optimizer-Hub/releases/latest)**
