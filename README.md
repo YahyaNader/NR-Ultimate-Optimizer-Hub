@@ -48,9 +48,10 @@
 
 | Capability | Stock Windows | Typical Script / Tweaker | ⚡ NR Ultimate Optimizer Hub |
 | :--- | :---: | :---: | :---: |
-| **Pre-Change Registry & Services Backup** | ❌ | ⚠️ Rare / Manual | ✅ **Automatic JSON Backups + 1-Click Revert** |
-| **Real-Time Telemetry & Jitter Lab** | ❌ | ❌ | ✅ **Live CPU/GPU/Timer + 4s Jitter + Before/After Card** |
-| **Per-Device PCIe MSI Interrupt Manager** | ❌ | ❌ | ✅ **Visual GPU / NIC / USB / Audio MSI Controls** |
+| **Pre-Change Snapshots & Profile Sharing** | ❌ | ⚠️ Rare / Manual | ✅ **Dated Atomic Snapshots + Signed `.nrhub` Export/Import** |
+| **Hardware-Aware Profiling & HDD Guard** | ❌ | ❌ | ✅ **Auto CPU/GPU/NVMe/SSD/HDD Detection + Smart Guard** |
+| **Real-Time Telemetry & 0.50ms Timer Lock** | ❌ | ❌ | ✅ **Live CPU/GPU/Timer + Auto 0.50ms Lock + Before/After Card** |
+| **Per-Device PCIe MSI & Off-CPU-0 Affinity** | ❌ | ❌ | ✅ **Visual GPU / NIC / USB / Audio MSI + Interrupt Pinning** |
 | **Auto-Detect Game Booster (System Tray)** | ❌ | ❌ | ✅ **GameLoop, Valorant, CS2, Fortnite, COD + Startup Mgr** |
 | **Revo-Style Deep Root Uninstaller** | ❌ | ❌ | ✅ **Win32 + AppX 4-Phase Root Clean + Force Remove** |
 | **Smart DNS Benchmarker & CyberSec Audit** | ❌ | ❌ | ✅ **6 Global DNS Latency Rank + Live TCP Ports & Hosts** |
@@ -64,12 +65,12 @@
 
 | Module | Engineering Scope & Capabilities |
 | :--- | :--- |
-| **📊 System Command Center & `Ctrl+K` Quick Pulse** | Live CPU load, GPU temperature/load, Kernel Timer resolution, TRIM/HAGS/SecureBoot health checks, NR Optimization Score, **6 tailored OS Profiles** (*Balanced, Pro Gaming + GameLoop, Extreme Plus, Fresh Install Clean OS, NVIDIA Max Edition, AMD Radeon Max Edition*), live YouTube feed & instant `Ctrl+K` search. |
-| **⚡ Kernel, CPU, GPU & Network Tweaks (112)** | Live registry read-back across 112 audited tweaks: MMCSS AlwaysOn + Latency Sensitive, `Win32PrioritySeparation` selector (`2`/`26`/`38`/`42`), BCD Dynamic Tick, NVIDIA Per-Core DPC + D3 Latency + Telemetry Off, DXGKrnl zero latency, AMD ULPS off, AFD FastSendDatagram, USB 3.0 U1/U2 link power off, NDIS multi-core RSS, 100% 4K Wallpaper quality & 0ms startup delay. |
-| **🎮 Auto Game Booster, Launchers & Startup** | Silent **System Tray** monitor that auto-detects running games (`GameLoop`, `Valorant`, `CS2`, `Fortnite`, `COD`, `GTA V`) to activate Ultimate Power + Standby RAM purge + High priority — plus per-game `.exe` GPU/FSO optimizer, GameLoop Ultra, Steam Lite, Discord Gaming Mode & reversible Startup Manager. |
+| **📊 System Command Center & `Ctrl+K` Quick Pulse** | Live CPU load, GPU temperature/load, Kernel Timer resolution, **Hardware-Aware Smart Banner** (auto-detects Intel/AMD topology, GPU vendor, NVMe/SSD/HDD + HDD guard), TRIM/HAGS/SecureBoot health checks, **6 tailored OS Profiles** (*Balanced, Pro Gaming + GameLoop, Extreme Plus, Fresh Install Clean OS, NVIDIA Max Edition, AMD Radeon Max Edition*), **Dated Atomic Snapshots** (`Revert Last Snapshot`), live YouTube feed & instant `Ctrl+K` search. |
+| **⚡ Kernel, CPU, GPU & Network Tweaks (112)** | Live registry read-back across 112 audited tweaks: MMCSS AlwaysOn + Latency Sensitive, `Win32PrioritySeparation` selector (`2`/`26`/`38`/`42`), BCD Dynamic Tick, NVIDIA Per-Core DPC + D3 Latency + Telemetry Off, DXGKrnl zero latency, AMD ULPS off, AFD FastSendDatagram, USB 3.0 U1/U2 link power off, NDIS multi-core RSS, 100% 4K Wallpaper quality, 0ms startup delay, plus **Signed `.nrhub` Custom Profile Export & Import**. |
+| **🎮 Auto Game Booster, 0.50ms Timer & Startup** | Silent **System Tray** monitor that auto-detects running games (`GameLoop`, `Valorant`, `CS2`, `Fortnite`, `COD`, `GTA V`) to lock **0.50ms Kernel Timer Resolution** + Ultimate Power + Standby RAM purge + High priority (cleanly released on exit) — plus per-game `.exe` GPU/FSO optimizer, GameLoop Ultra, Steam Lite, Discord Gaming Mode & reversible Startup Manager. |
 | **📦 Official WinGet App Installer (215 Apps)** | Silent installation across 9 categories (*Browsers, Gaming & Emulators, Runtimes, Utilities, Audio, Media, Dev & Code, CyberSec & VPN, Office & Chat*), 5 curated 1-click presets, Installed scanner, Bulk Update All, and JSON selection export/import. |
 | **🗑️ Deep Root Uninstaller** | Scans all Win32 (x64/x86/User) programs and Microsoft Store AppX packages. Executes 4-phase root removal: terminates locked processes, runs uninstaller/deprovisions AppX, and cleans leftover directories, `AppData`, shortcuts & orphaned registry keys. |
-| **🎯 Latency Lab, PCIe MSI & BIOS Blueprint** | Live `NtQueryTimerResolution` reader, 4-second OS scheduling jitter & gaming ping test, persistent **Before vs After** benchmark card (with Discord copy), visual per-device **PCIe MSI Manager** (GPU/NIC/USB/NVMe/Audio), and Intel/AMD BIOS optimization checklist + 1-click Reboot to UEFI/BIOS. |
+| **🎯 Latency Lab, PCIe MSI & Off-CPU-0 Affinity** | Live `NtQueryTimerResolution` reader, 4-second OS scheduling jitter & gaming ping test, persistent **Before vs After** benchmark card (with Discord copy), visual per-device **PCIe MSI Manager + Off-CPU-0 Interrupt Affinity** pinning (GPU/NIC/USB/NVMe/Audio), and Intel/AMD BIOS optimization checklist + 1-click Reboot to UEFI/BIOS. |
 | **🔐 CyberSec Inspector & Smart Fastest DNS** | Benchmarks 6 global DNS providers (*Cloudflare, Google, Quad9, AdGuard, ControlD, OpenDNS*) on your exact line with 1-click Apply/DHCP Reset, monitors active TCP Established/Listening ports & PIDs, inspects `hosts`, and runs a Windows security posture audit. |
 | **⚙️ Audited Windows Services Manager (45)** | Individual checkboxes, *Safe Gaming*, *Xbox Only*, *Disable All Safe*, and *Enable All* backed by exact original startup-type snapshots (`BrokerInfrastructure` & `FontCache` protected). |
 | **🛡️ Privacy, Defender, Windows Update & Debloater (50)** | 50-package Microsoft & OEM AppX Debloater with `Deprovisioned` anti-reinstall registry keys (Store, Calculator, Notepad, Paint & WebView2 protected), full **Windows Update Manager** (*Security Updates Only, Pause 35 Days, Block Auto Drivers, Disable, Enable*), plus reversible Windows Defender controls. |
