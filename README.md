@@ -9,12 +9,12 @@
 
 <br />
 
-[![Official Website](https://img.shields.io/badge/🌐_OFFICIAL_WEBSITE-VISIT_NOW-00E5FF?style=for-the-badge&logoColor=000000)](https://yahyanader.github.io/NR-Ultimate-Optimizer-Hub/)
+[![Official Website](https://img.shields.io/badge/🌐_OFFICIAL_WEBSITE-VISIT_NOW-00E5FF?style=for-the-badge&logoColor=000000)](https://nr-ultimate-optimizer-hub.pages.dev/)
 [![Download Setup](https://img.shields.io/badge/⬇️_DOWNLOAD_SETUP-WINDOWS_10%2F11-10B981?style=for-the-badge&logoColor=ffffff)](https://github.com/YahyaNader/NR-Ultimate-Optimizer-Hub/releases/latest)
 
 [![Total Downloads](https://img.shields.io/github/downloads/YahyaNader/NR-Ultimate-Optimizer-Hub/total?style=for-the-badge&label=DOWNLOADS&color=3B82F6)](https://github.com/YahyaNader/NR-Ultimate-Optimizer-Hub/releases/latest)
 [![VirusTotal](https://img.shields.io/badge/🛡️_VIRUSTOTAL-67%2F68_CLEAN-10B981?style=for-the-badge)](https://www.virustotal.com/gui/file/cbfdb960de8490970502ee05a5139f4576d983696ca78aebaeed2004963685aa)
-[![Windows](https://img.shields.io/badge/OS-WIN_10_%26_11_(64--BIT)-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://yahyanader.github.io/NR-Ultimate-Optimizer-Hub/)
+[![Windows](https://img.shields.io/badge/OS-WIN_10_%26_11_(64--BIT)-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://nr-ultimate-optimizer-hub.pages.dev/)
 
 [![YouTube](https://img.shields.io/badge/YouTube-@yahianadermahmoudtech-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@yahianadermahmoudtech)
 [![Discord](https://img.shields.io/badge/Discord-Join_Official_Server-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/N3UdcMkabB)
@@ -25,7 +25,7 @@
 
 ## 🚀 Quick Start (60 Seconds)
 
-1. **Download Official Setup:** Go to **[Latest Release](https://github.com/YahyaNader/NR-Ultimate-Optimizer-Hub/releases/latest)** or the **[Official Website](https://yahyanader.github.io/NR-Ultimate-Optimizer-Hub/)** and grab **`NR-Ultimate-Optimizer-Hub-Setup.exe`**.
+1. **Download Official Setup:** Go to **[Latest Release](https://github.com/YahyaNader/NR-Ultimate-Optimizer-Hub/releases/latest)** or the **[Official Website](https://nr-ultimate-optimizer-hub.pages.dev/)** and grab **`NR-Ultimate-Optimizer-Hub-Setup.exe`**.
 2. **Install & Auto-Backup:** Run the installer once. Before applying any tweak or service change, the hub automatically backs up your original Windows values.
 3. **Boost & Enjoy:** Minimize to the **System Tray** so Auto Game Booster activates automatically whenever you launch a game — with **automatic updates** built in.
 
@@ -63,7 +63,7 @@
 ## 🛡️ Safety, Transparency & Verification
 
 - **✅ 100% Anti-Cheat Safe:** Works purely through official Windows configuration, power plans, and hardware interrupt priorities — never touches or modifies game files (`Vanguard`, `EAC`, `BattlEye`, `RICOCHET`, `GameLoop`, `VAC`).
-- **✅ Verified Clean on VirusTotal:** All **67 major global engines** (Microsoft Defender, Kaspersky, BitDefender, ESET, Avast, AVG, Avira, Malwarebytes) verify `0 threats`. View the full report and explanation on the **[Official Website](https://yahyanader.github.io/NR-Ultimate-Optimizer-Hub/#security)**.
+- **✅ Verified Clean on VirusTotal:** All **67 major global engines** (Microsoft Defender, Kaspersky, BitDefender, ESET, Avast, AVG, Avira, Malwarebytes) verify `0 threats`. View the full report and explanation on the **[Official Website](https://nr-ultimate-optimizer-hub.pages.dev/#security)**.
 - **✅ Full Rollback & Clean Uninstall:** Every registry and service tweak is backed up before applying, and `Uninstall.exe` cleanly removes the entire application and shortcuts whenever you want.
 
 ---
@@ -73,6 +73,6 @@
 ### 👨‍💻 Engineered by **Yahia Nader Mahmoud**
 *Windows Optimization Specialist • Tech YouTuber • Cybersecurity Enthusiast*
 
-**[🌐 Official Website](https://yahyanader.github.io/NR-Ultimate-Optimizer-Hub/)** • **[▶️ YouTube](https://youtube.com/@yahianadermahmoudtech)** • **[💬 Discord](https://discord.gg/N3UdcMkabB)** • **[📥 Download Setup](https://github.com/YahyaNader/NR-Ultimate-Optimizer-Hub/releases/latest)**
+**[🌐 Official Website](https://nr-ultimate-optimizer-hub.pages.dev/)** • **[▶️ YouTube](https://youtube.com/@yahianadermahmoudtech)** • **[💬 Discord](https://discord.gg/N3UdcMkabB)** • **[📥 Download Setup](https://github.com/YahyaNader/NR-Ultimate-Optimizer-Hub/releases/latest)**
 
 </div>
