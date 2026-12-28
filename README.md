@@ -13,7 +13,7 @@
 [![Download Setup](https://img.shields.io/badge/⬇️_DOWNLOAD_SETUP-WINDOWS_10%2F11-10B981?style=for-the-badge&logoColor=ffffff)](https://github.com/YahyaNader/NR-Ultimate-Optimizer-Hub/releases/latest)
 
 [![Total Downloads](https://img.shields.io/github/downloads/YahyaNader/NR-Ultimate-Optimizer-Hub/total?style=for-the-badge&label=DOWNLOADS&color=3B82F6)](https://github.com/YahyaNader/NR-Ultimate-Optimizer-Hub/releases/latest)
-[![VirusTotal](https://img.shields.io/badge/🛡️_VIRUSTOTAL-68%2F69_CLEAN-10B981?style=for-the-badge)](https://www.virustotal.com/gui/file/7c9423f857f41f2fcd9661e6bcc4be480c5be630b994cf0d0d07d78dfea38461)
+[![VirusTotal](https://img.shields.io/badge/🛡️_VIRUSTOTAL-67%2F68_CLEAN-10B981?style=for-the-badge)](https://www.virustotal.com/gui/file/cbfdb960de8490970502ee05a5139f4576d983696ca78aebaeed2004963685aa)
 [![Windows](https://img.shields.io/badge/OS-WIN_10_%26_11_(64--BIT)-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://nr-ultimate-optimizer-hub.pages.dev/)
 [![Languages](https://img.shields.io/badge/UI-ENGLISH_%2F_العربية_RTL-8B5CF6?style=for-the-badge)](https://nr-ultimate-optimizer-hub.pages.dev/)
 
@@ -32,7 +32,7 @@
 
 | 📦 Official Apps | ⚡ Kernel & FPS Tweaks | ⚙️ Audited Services | 🛡️ AppX Debloater | 🔧 WIN_FIX Tools | 🌐 Interface |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| **215** | **112** | **45** | **50** | **22** | **EN / AR (RTL)** |
+| **215** | **116** | **45** | **50** | **22** | **EN / AR (RTL)** |
 
 ---
 
@@ -65,9 +65,9 @@
 
 | Module | Engineering Scope & Capabilities |
 | :--- | :--- |
-| **📊 System Command Center & `Ctrl+K` Quick Pulse** | Live CPU load, GPU temperature/load, Kernel Timer resolution, **Hardware-Aware Smart Banner** (auto-detects Intel/AMD topology, GPU vendor, NVMe/SSD/HDD + HDD guard), TRIM/HAGS/SecureBoot health checks, **6 tailored OS Profiles** (*Balanced, Pro Gaming + GameLoop, Extreme Plus, Fresh Install Clean OS, NVIDIA Max Edition, AMD Radeon Max Edition*), **Dated Atomic Snapshots** (`Revert Last Snapshot`), live YouTube feed & instant `Ctrl+K` search. |
-| **⚡ Kernel, CPU, GPU & Network Tweaks (112)** | Live registry read-back across 112 audited tweaks: MMCSS AlwaysOn + Latency Sensitive, `Win32PrioritySeparation` selector (`2`/`26`/`38`/`42`), BCD Dynamic Tick, NVIDIA Per-Core DPC + D3 Latency + Telemetry Off, DXGKrnl zero latency, AMD ULPS off, AFD FastSendDatagram, USB 3.0 U1/U2 link power off, NDIS multi-core RSS, 100% 4K Wallpaper quality, 0ms startup delay, plus **Signed `.nrhub` Custom Profile Export & Import**. |
-| **🎮 Auto Game Booster, 0.50ms Timer & Startup** | Silent **System Tray** monitor that auto-detects running games (`GameLoop`, `Valorant`, `CS2`, `Fortnite`, `COD`, `GTA V`) to lock **0.50ms Kernel Timer Resolution** + Ultimate Power + Standby RAM purge + High priority (cleanly released on exit) — plus per-game `.exe` GPU/FSO optimizer, GameLoop Ultra, Steam Lite, Discord Gaming Mode & reversible Startup Manager. |
+| **📊 System Command Center & `Ctrl+K` Quick Pulse** | Live CPU load, GPU temperature/load, Kernel Timer resolution, **Hardware-Aware Smart Banner** (auto-detects Intel/AMD topology, GPU vendor, NVMe/SSD/HDD + HDD guard), TRIM/HAGS/SecureBoot health checks, **6 tailored OS Profiles** (*Daily Clean & Safe, Competitive Gaming + GameLoop, NR Max FPS Extreme, Low-End & Laptop Boost, NVIDIA Max Edition, AMD Radeon Max Edition*), **Dated Atomic Snapshots** (`Revert Last Snapshot`), live YouTube feed & instant `Ctrl+K` search. |
+| **⚡ Kernel, CPU, GPU, Input & Hosts Tweaks (116)** | Live registry read-back across 116 audited tweaks: Mouse/Keyboard Input Buffer 24, FilterKeys Fast Repeat, **40+ Domain Hosts Telemetry Blocker (0% RAM)**, **14 Telemetry Scheduled Tasks Off**, MMCSS AlwaysOn + Latency Sensitive, `Win32PrioritySeparation` selector (`2`/`26`/`38`/`42`), BCD Dynamic Tick, NVIDIA Per-Core DPC + D3 Latency + Telemetry Off, DXGKrnl zero latency, AMD ULPS off, AFD FastSendDatagram, USB 3.0 U1/U2 link power off, NDIS multi-core RSS, plus **Signed `.nrhub` Custom Profile Export & Import**. |
+| **🎮 Auto Game Booster, Turbo Boot & UE4/UE5 Configs** | Silent **System Tray** monitor that auto-detects running games (`GameLoop`, `Valorant`, `CS2`, `Fortnite`, `COD`, `GTA V`) to lock **0.50ms Kernel Timer Resolution** + Ultimate Power + Standby RAM purge + High priority — plus **Turbo Boot Optimizer**, **Unreal Engine 4/5 `Engine.ini` FPS Optimizer** (with `.nrbak` restore), per-game `.exe` GPU/FSO optimizer, GameLoop Ultra, Steam Lite, Discord Gaming Mode & reversible Startup Manager. |
 | **📦 Official WinGet App Installer (215 Apps)** | Silent installation across 9 categories (*Browsers, Gaming & Emulators, Runtimes, Utilities, Audio, Media, Dev & Code, CyberSec & VPN, Office & Chat*), 5 curated 1-click presets, Installed scanner, Bulk Update All, and JSON selection export/import. |
 | **🗑️ Deep Root Uninstaller** | Scans all Win32 (x64/x86/User) programs and Microsoft Store AppX packages. Executes 4-phase root removal: terminates locked processes, runs uninstaller/deprovisions AppX, and cleans leftover directories, `AppData`, shortcuts & orphaned registry keys. |
 | **🎯 Latency Lab, PCIe MSI & Off-CPU-0 Affinity** | Live `NtQueryTimerResolution` reader, 4-second OS scheduling jitter & gaming ping test, persistent **Before vs After** benchmark card (with Discord copy), visual per-device **PCIe MSI Manager + Off-CPU-0 Interrupt Affinity** pinning (GPU/NIC/USB/NVMe/Audio), and Intel/AMD BIOS optimization checklist + 1-click Reboot to UEFI/BIOS. |
@@ -75,7 +75,7 @@
 | **⚙️ Audited Windows Services Manager (45)** | Individual checkboxes, *Safe Gaming*, *Xbox Only*, *Disable All Safe*, and *Enable All* backed by exact original startup-type snapshots (`BrokerInfrastructure` & `FontCache` protected). |
 | **🛡️ Privacy, Defender, Windows Update & Debloater (50)** | 50-package Microsoft & OEM AppX Debloater with `Deprovisioned` anti-reinstall registry keys (Store, Calculator, Notepad, Paint & WebView2 protected), full **Windows Update Manager** (*Security Updates Only, Pause 35 Days, Block Auto Drivers, Disable, Enable*), plus reversible Windows Defender controls. |
 | **🧹 Clean Windows Deep Engine & Right-Click Pack** | 1-click **Clean Windows** deep purge (Temp, WinGet, Prefetch, WER/CrashDumps, Windows Update & DeliveryOptimization caches, DISM WinSxS ResetBase, DirectX/NVIDIA/AMD Shaders, GameLoop/Valorant/Fortnite/FiveM/Steam/Discord caches, Thumbnails, Recycle Bin, SSD TRIM, DNS, Winsock & Standby RAM), automatic **>75% Smart RAM Guard**, plus **`NR Ultimate Tools`** (7 tools incl. Services) & separate cascading **`NR Power Plan`** desktop right-click menus. |
-| **🖼️ Live 4K Wallpapers Hub** | Auto-updating 4K Fresh Drops / Top / Random feeds, category filters, embedded `4kwallpapers.com` browser with Auto-Apply on download, *My Downloaded* local gallery, and System-Wide 4K enforcement (Desktop, Lock Screen & Sign-In). |
+| **🖼️ Multi-Site Ad-Free 4K / 8K Wallpapers Hub** | 19 live 4K/8K/Ultrawide categories, ad-free embedded browser with 70+ network ad/popup blocker across **`4kwallpapers.com`**, **`hdqwalls.com`**, **`wall.alphacoders.com`**, and **`wallhaven.cc`** with Auto-Apply on download, *My Downloaded* local gallery, and 1-click **Unlock Personalize** (Desktop wallpapers applied cleanly without ever locking Windows Personalize). |
 | **🔧 WIN_FIX Repair & Backup Center (22 Tools)** | Categorized maintenance suite: `SFC /scannow`, `DISM` (`CheckHealth`/`ScanHealth`/`RestoreHealth`/`StartComponentCleanup`), `CHKDSK`, SSD TRIM, Winsock/TCP/DNS/Firewall resets, Windows Update & Store repair, Icon Cache rebuild, Event Logs clear, and WinRE/BIOS boot tools. |
 | **🔄 Built-In Automatic Updates** | Automatically checks GitHub Releases on startup and seamlessly installs official updates via the Setup installer. |
 
@@ -103,10 +103,10 @@
 
 ---
 
-## 🛡️ Security, Transparency & VirusTotal (68/69 Clean)
+## 🛡️ Security, Transparency & VirusTotal (67/68 Clean)
 
 - **✅ Anti-Cheat Safe by Design:** Modifies strictly official Windows OS settings, power plans, registry priorities, and hardware interrupt modes — never injects into or modifies game files/memory (`Riot Vanguard`, `Easy Anti-Cheat`, `BattlEye`, `RICOCHET`, `GameLoop`, `VAC`).
-- **✅ Why does VirusTotal show `68/69 Clean` (1 Flag)?**
+- **✅ Why does VirusTotal show `67/68 Clean` (1 Flag)?**
   All **67 major global security vendors** — including **Microsoft Defender**, **Kaspersky**, **BitDefender**, **ESET-NOD32**, **Avast**, **AVG**, **Avira**, and **Malwarebytes** — verify `NR-Ultimate-Optimizer-Hub-Setup.exe` as **100% Clean (Undetected)**. The single flag (`SecureAge`) is a well-known automated static **False Positive** common to unsigned independent freeware Windows installers that request Administrator privileges to tune Registry keys and Services. Inspect the full scan proof and official SHA-256 checksum on the **[Official Security Page](https://nr-ultimate-optimizer-hub.pages.dev/#security)**.
 - **✅ Automatic Backups & Clean Uninstall:** Every registry and service change is backed up locally before applying (`Revert All` / `Revert Backup` anytime), and `Uninstall.exe` cleanly removes the application, shortcuts, and Windows registration.
 
@@ -117,7 +117,7 @@
 <details>
 <summary><strong>1. Why does Windows SmartScreen say "Windows protected your PC" on first run?</strong></summary>
 <br />
-Windows SmartScreen triggers on almost all independent freeware utilities that are not signed with an expensive commercial EV Code-Signing certificate ($400+/year). Click <strong>More info</strong> → <strong>Run anyway</strong>. You can verify the exact SHA-256 checksum and 68/69 VirusTotal report on our <a href="https://nr-ultimate-optimizer-hub.pages.dev/#security">Official Security Page</a> beforehand.
+Windows SmartScreen triggers on almost all independent freeware utilities that are not signed with an expensive commercial EV Code-Signing certificate ($400+/year). Click <strong>More info</strong> → <strong>Run anyway</strong>. You can verify the exact SHA-256 checksum and 67/68 VirusTotal report on our <a href="https://nr-ultimate-optimizer-hub.pages.dev/#security">Official Security Page</a> beforehand.
 </details>
 
 <details>
