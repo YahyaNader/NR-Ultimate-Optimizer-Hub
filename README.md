@@ -32,7 +32,7 @@
 
 | 📦 Official Apps | ⚡ Kernel & FPS Tweaks | ⚙️ Audited Services | 🛡️ AppX Debloater | 🔧 WIN_FIX Tools | 🌐 Interface |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| **215** | **116** | **45** | **50** | **22** | **EN / AR (RTL)** |
+| **215** | **121** | **45** | **50** | **22** | **EN / AR (RTL)** |
 
 ---
 
@@ -61,12 +61,12 @@
 
 ---
 
-## ⚡ All 13 Modules Included
+## ⚡ All 14 Modules Included
 
 | Module | Engineering Scope & Capabilities |
 | :--- | :--- |
 | **📊 System Command Center & `Ctrl+K` Quick Pulse** | Live CPU load, GPU temperature/load, Kernel Timer resolution, **Hardware-Aware Smart Banner** (auto-detects Intel/AMD topology, GPU vendor, NVMe/SSD/HDD + HDD guard), TRIM/HAGS/SecureBoot health checks, **6 tailored OS Profiles** (*Daily Clean & Safe, Competitive Gaming + GameLoop, NR Max FPS Extreme, Low-End & Laptop Boost, NVIDIA Max Edition, AMD Radeon Max Edition*), **Dated Atomic Snapshots** (`Revert Last Snapshot`), live YouTube feed & instant `Ctrl+K` search. |
-| **⚡ Kernel, CPU, GPU, Input & Hosts Tweaks (116)** | Live registry read-back across 116 audited tweaks: Mouse/Keyboard Input Buffer 24, FilterKeys Fast Repeat, **40+ Domain Hosts Telemetry Blocker (0% RAM)**, **14 Telemetry Scheduled Tasks Off**, MMCSS AlwaysOn + Latency Sensitive, `Win32PrioritySeparation` selector (`2`/`26`/`38`/`42`), BCD Dynamic Tick, NVIDIA Per-Core DPC + D3 Latency + Telemetry Off, DXGKrnl zero latency, AMD ULPS off, AFD FastSendDatagram, USB 3.0 U1/U2 link power off, NDIS multi-core RSS, plus **Signed `.nrhub` Custom Profile Export & Import**. |
+| **⚡ Kernel, CPU, GPU, Input & Hosts Tweaks (121)** | Live registry read-back across 121 audited tweaks: Mouse/Keyboard Input Buffer 24, FilterKeys Fast Repeat, **40+ Domain Hosts Telemetry Blocker (0% RAM)**, **14 Telemetry Scheduled Tasks Off**, DirectX `MaxFrameLatency=1`, GameBar PresenceWriter Off, Opt-In VBS/HVCI FPS Boost, MMCSS AlwaysOn + Latency Sensitive, `Win32PrioritySeparation` selector (`2`/`26`/`38`/`42`), BCD Dynamic Tick, NVIDIA Per-Core DPC + D3 Latency + Telemetry Off, DXGKrnl zero latency, AMD ULPS off, AFD FastSendDatagram, USB 3.0 U1/U2 link power off, NDIS multi-core RSS, plus **Signed `.nrhub` Custom Profile Export & Import**. |
 | **🎮 Auto Game Booster, Turbo Boot & UE4/UE5 Configs** | Silent **System Tray** monitor that auto-detects running games (`GameLoop`, `Valorant`, `CS2`, `Fortnite`, `COD`, `GTA V`) to lock **0.50ms Kernel Timer Resolution** + Ultimate Power + Standby RAM purge + High priority — plus **Turbo Boot Optimizer**, **Unreal Engine 4/5 `Engine.ini` FPS Optimizer** (with `.nrbak` restore), per-game `.exe` GPU/FSO optimizer, GameLoop Ultra, Steam Lite, Discord Gaming Mode & reversible Startup Manager. |
 | **📦 Official WinGet App Installer (215 Apps)** | Silent installation across 9 categories (*Browsers, Gaming & Emulators, Runtimes, Utilities, Audio, Media, Dev & Code, CyberSec & VPN, Office & Chat*), 5 curated 1-click presets, Installed scanner, Bulk Update All, and JSON selection export/import. |
 | **🗑️ Deep Root Uninstaller** | Scans all Win32 (x64/x86/User) programs and Microsoft Store AppX packages. Executes 4-phase root removal: terminates locked processes, runs uninstaller/deprovisions AppX, and cleans leftover directories, `AppData`, shortcuts & orphaned registry keys. |
@@ -75,7 +75,8 @@
 | **⚙️ Audited Windows Services Manager (45)** | Individual checkboxes, *Safe Gaming*, *Xbox Only*, *Disable All Safe*, and *Enable All* backed by exact original startup-type snapshots (`BrokerInfrastructure` & `FontCache` protected). |
 | **🛡️ Privacy, Defender, Windows Update & Debloater (50)** | 50-package Microsoft & OEM AppX Debloater with `Deprovisioned` anti-reinstall registry keys (Store, Calculator, Notepad, Paint & WebView2 protected), full **Windows Update Manager** (*Security Updates Only, Pause 35 Days, Block Auto Drivers, Disable, Enable*), plus reversible Windows Defender controls. |
 | **🧹 Clean Windows Deep Engine & Right-Click Pack** | 1-click **Clean Windows** deep purge (Temp, WinGet, Prefetch, WER/CrashDumps, Windows Update & DeliveryOptimization caches, DISM WinSxS ResetBase, DirectX/NVIDIA/AMD Shaders, GameLoop/Valorant/Fortnite/FiveM/Steam/Discord caches, Thumbnails, Recycle Bin, SSD TRIM, DNS, Winsock & Standby RAM), automatic **>75% Smart RAM Guard**, plus **`NR Ultimate Tools`** (7 tools incl. Services) & separate cascading **`NR Power Plan`** desktop right-click menus. |
-| **🖼️ Multi-Site Ad-Free 4K / 8K Wallpapers Hub** | 19 live 4K/8K/Ultrawide categories, ad-free embedded browser with 70+ network ad/popup blocker across **`4kwallpapers.com`**, **`hdqwalls.com`**, **`wall.alphacoders.com`**, and **`wallhaven.cc`** with Auto-Apply on download, *My Downloaded* local gallery, and 1-click **Unlock Personalize** (Desktop wallpapers applied cleanly without ever locking Windows Personalize). |
+| **🎨 Windows Customization Studio** | Complete 1-click visual customization: Dark/Light/Hybrid theme, Transparency/Acrylic toggle, 7 Accent Color swatches (Taskbar & Titlebar tint), Taskbar alignment/size/clock seconds/search/auto-hide, Classic Win10 vs Modern Win11 context menu, Explorer view (extensions, hidden files, compact mode, This PC), Desktop System Icons & Shortcut Arrows, **System UI Font Customizer** (with 1-click default restore), Lock Screen blur/ads/skip controls & 1-click **Unlock Personalize**. |
+| **🖼️ Multi-Site Ad-Free 4K / 8K Wallpapers Hub** | 21 high-volume live 4K/8K/Ultrawide/Bing Daily categories, ad-free embedded browser with 70+ network ad/popup blocker across **`4kwallpapers.com`**, **`hdqwalls.com`**, **`wall.alphacoders.com`**, and **`wallhaven.cc`** with Auto-Apply on download, *My Downloaded* local gallery, and 1-click **Unlock Personalize** (Desktop wallpapers applied cleanly without ever locking Windows Personalize). |
 | **🔧 WIN_FIX Repair & Backup Center (22 Tools)** | Categorized maintenance suite: `SFC /scannow`, `DISM` (`CheckHealth`/`ScanHealth`/`RestoreHealth`/`StartComponentCleanup`), `CHKDSK`, SSD TRIM, Winsock/TCP/DNS/Firewall resets, Windows Update & Store repair, Icon Cache rebuild, Event Logs clear, and WinRE/BIOS boot tools. |
 | **🔄 Built-In Automatic Updates** | Automatically checks GitHub Releases on startup and seamlessly installs official updates via the Setup installer. |
 
