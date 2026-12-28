@@ -5,7 +5,7 @@
 # ⚡ NR Ultimate Optimizer Hub
 
 ### **All-in-One Windows 10 & 11 System Optimization, Latency & Maintenance Utility**
-**OS-Level Tweaks • Anti-Cheat Safe • Automatic Pre-Change Backups • Bilingual (EN / AR RTL)**
+**OS-Level Tweaks • Automatic Pre-Change Backups • SHA-256 Verified Updates • Bilingual (EN / AR RTL)**
 
 <br />
 
@@ -13,7 +13,7 @@
 [![Download Setup](https://img.shields.io/badge/⬇️_DOWNLOAD_SETUP-WINDOWS_10%2F11-10B981?style=for-the-badge&logoColor=ffffff)](https://github.com/YahyaNader/NR-Ultimate-Optimizer-Hub/releases/latest)
 
 [![Total Downloads](https://img.shields.io/github/downloads/YahyaNader/NR-Ultimate-Optimizer-Hub/total?style=for-the-badge&label=DOWNLOADS&color=3B82F6)](https://github.com/YahyaNader/NR-Ultimate-Optimizer-Hub/releases/latest)
-[![VirusTotal](https://img.shields.io/badge/🛡️_VIRUSTOTAL-67%2F68_CLEAN-10B981?style=for-the-badge)](https://www.virustotal.com/gui/file/cbfdb960de8490970502ee05a5139f4576d983696ca78aebaeed2004963685aa)
+[![VirusTotal](https://img.shields.io/badge/🔍_VIRUSTOTAL-69%2F70_UNDETECTED-10B981?style=for-the-badge)](https://www.virustotal.com/gui/file/77f1b700f8359e18364f2e4a50aa5cf61103529eb70c462a322c4fb2cfe58924)
 [![Windows](https://img.shields.io/badge/OS-WIN_10_%26_11_(64--BIT)-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://nr-ultimate-optimizer-hub.pages.dev/)
 [![Languages](https://img.shields.io/badge/UI-ENGLISH_%2F_العربية_RTL-8B5CF6?style=for-the-badge)](https://nr-ultimate-optimizer-hub.pages.dev/)
 
@@ -91,7 +91,7 @@
 | **🎯 OS Scheduling Jitter** | `2.84 ms` | **`0.41 ms`** |
 | **⚙️ Background Processes** | `178 procs` | **`91 procs`** |
 | **🧠 Idle RAM Footprint** | `6.4 GB` | **`3.9 GB`** |
-| **🛡️ Anti-Cheat Compatibility** | Standard | **`OS-Level Only • Anti-Cheat Safe`** |
+| **🛡️ Modification Scope** | Standard | **`OS-Level Only (No Game Injection)`** |
 
 > *Note: Figures above reflect a representative Windows 11 (64-bit) desktop test bench. Actual results vary depending on CPU/GPU hardware, RAM capacity, OS build, and installed background applications.*
 
@@ -105,12 +105,11 @@
 
 ---
 
-## 🛡️ Security, Transparency & VirusTotal (67/68 Clean)
+## 🛡️ Security, SHA-256 Verification & Transparency
 
-- **✅ Anti-Cheat Safe by Design:** Modifies strictly official Windows OS settings, power plans, registry priorities, and hardware interrupt modes — never injects into or modifies game files/memory (`Riot Vanguard`, `Easy Anti-Cheat`, `BattlEye`, `RICOCHET`, `GameLoop`, `VAC`).
-- **✅ Why does VirusTotal show `67/68 Clean` (1 Flag)?**
-  All **67 major global security vendors** — including **Microsoft Defender**, **Kaspersky**, **BitDefender**, **ESET-NOD32**, **Avast**, **AVG**, **Avira**, and **Malwarebytes** — verify `NR-Ultimate-Optimizer-Hub-Setup.exe` as **100% Clean (Undetected)**. The single flag (`SecureAge`) is a well-known automated static **False Positive** common to unsigned independent freeware Windows installers that request Administrator privileges to tune Registry keys and Services. Inspect the full scan proof and official SHA-256 checksum on the **[Official Security Page](https://nr-ultimate-optimizer-hub.pages.dev/#security)**.
-- **✅ Automatic Backups & Clean Uninstall:** Every registry and service change is backed up locally before applying (`Revert All` / `Revert Backup` anytime), and `Uninstall.exe` cleanly removes the application, shortcuts, and Windows registration.
+- **✅ OS-Level Scope Only:** Configures Windows OS settings, power plans, registry priorities, and PCIe MSI interrupt modes — never injects into or modifies game files or memory.
+- **✅ Verified VirusTotal Scan & SHA-256 Integrity:** Current release `NR-Ultimate-Optimizer-Hub-Setup.exe` (`6.26 MB`, SHA-256 `77f1b700f8359e18364f2e4a50aa5cf61103529eb70c462a322c4fb2cfe58924`) was scanned directly on **[VirusTotal (69/70 Undetected)](https://www.virustotal.com/gui/file/77f1b700f8359e18364f2e4a50aa5cf61103529eb70c462a322c4fb2cfe58924)** — Microsoft, Kaspersky, BitDefender, ESET-NOD32, CrowdStrike Falcon, SentinelOne, Sophos, Malwarebytes, Avast, and AVG all report Undetected (1/70 static flag: `SecureAge`, common on unsigned single-file Windows installers). The built-in auto-updater strictly compares versions forward-only (never downgrading) and cryptographically verifies the GitHub Release asset's **SHA-256 digest** before running any update.
+- **✅ Comprehensive Pre-Change Backups & Clean Uninstall:** Automatically backs up original Registry values, Services, Policy values (without deleting unrelated Policies), Hosts, BCD store, and active Power Plan before changes (`Revert All` / `Revert Last Snapshot` anytime), and `Uninstall.exe` cleanly removes the application, shortcuts, and Windows registration.
 
 ---
 
@@ -119,7 +118,7 @@
 <details>
 <summary><strong>1. Why does Windows SmartScreen say "Windows protected your PC" on first run?</strong></summary>
 <br />
-Windows SmartScreen triggers on almost all independent freeware utilities that are not signed with an expensive commercial EV Code-Signing certificate ($400+/year). Click <strong>More info</strong> → <strong>Run anyway</strong>. You can verify the exact SHA-256 checksum and 67/68 VirusTotal report on our <a href="https://nr-ultimate-optimizer-hub.pages.dev/#security">Official Security Page</a> beforehand.
+Windows SmartScreen triggers on almost all independent freeware utilities that are not signed with an expensive commercial EV Code-Signing certificate ($400+/year). Click <strong>More info</strong> → <strong>Run anyway</strong>. You can verify the exact current SHA-256 checksum and inspect it directly on VirusTotal via our <a href="https://nr-ultimate-optimizer-hub.pages.dev/#security">Official Security Page</a> beforehand.
 </details>
 
 <details>
